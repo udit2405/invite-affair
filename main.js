@@ -79,10 +79,10 @@
   rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { goTo(active + 1); pauseAuto(); } if (e.key === 'ArrowLeft') { goTo(active - 1); pauseAuto(); } });
   cards.forEach((c, i) => c.addEventListener('click', e => { if (e.target.closest('.card-sample')) return; if (i !== active) { goTo(i); pauseAuto(); } }));
   // mouse drag (touch already swipes natively)
-  let dragX = null, dragStart = 0, moved = false;
-  rail.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.target.closest('a, button')) return; dragX = e.clientX; dragStart = rail.scrollLeft; moved = false; rail.classList.add('drag'); });
+  let dragX = null, dragStart = 0, moved = false, downCard = null;
+  rail.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.target.closest('a, button')) return; dragX = e.clientX; dragStart = rail.scrollLeft; moved = false; downCard = e.target.closest('.card-p'); rail.classList.add('drag'); });
   addEventListener('pointermove', e => { if (dragX === null) return; const dx = e.clientX - dragX; if (Math.abs(dx) > 4) moved = true; rail.scrollLeft = dragStart - dx; });
-  addEventListener('pointerup', () => { if (dragX === null) return; dragX = null; rail.classList.remove('drag'); markActive(); goTo(active); });
+  addEventListener('pointerup', () => { if (dragX === null) return; dragX = null; rail.classList.remove('drag'); const tapped = !moved && downCard ? cards.indexOf(downCard) : -1; downCard = null; if (tapped >= 0) { goTo(tapped); pauseAuto(); return; } markActive(); goTo(active); });
   rail.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
   // gentle autoplay; stops on any interaction for a while, and when off screen
   let autoUntil = 0, railVisible = false;
