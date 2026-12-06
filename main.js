@@ -6,13 +6,11 @@
 
   /* ---------- offerings data ---------- */
   const OFFER = [
-    { k: 'anim', name: 'Animated wedding invitations', tag: 'NEW', d: 'Your story in motion: florals bloom, names write themselves and your song plays as the pages turn.' },
-    { k: 'paper', name: '3D paper-craft invitations', tag: 'NEW', d: 'Layered paper arches, wax seals and pop-up scenes that feel like a real card in your hands.' },
-    { k: 'wa', name: 'WhatsApp wedding invitations', d: 'A single link that opens in seconds, right from the chat. Made for the family group.' },
-    { k: 'site', name: 'Wedding websites', d: 'Location photos, your story, every function, venues and your family album, published live on your own domain. Domain and hosting included.', price: '₹69,999', sample: 'sample/' },
-    { k: 'rsvp', name: 'RSVP management', tag: 'LIVE', d: 'Guests reply in a tap. You watch every yes, headcount and meal choice come in live.' },
-    { k: 'itin', name: 'Digital wedding itineraries', d: 'Every function, time and venue in one clear timeline with maps and reminders.' },
-    { k: 'std', name: 'Save-the-date videos', tag: 'EXCLUSIVE', d: 'A short cinematic reveal that announces your date months before the invitation.' },
+    { k: 'paper', name: '3D paper-craft style', tag: 'UPGRADE', d: 'Layered paper arches, wax seals and pop-up scenes that feel like a real card in your hands. A style upgrade on any plan.', plan: 'Style upgrade · <b>₹1,999</b>' },
+    { k: 'site', name: 'Wedding website', d: 'Location photos, your story, every function, venues and your family album, published live on your own domain. Domain and hosting included.', plan: 'Shahi Website · <b>₹34,999</b>', sample: 'sample/' },
+    { k: 'rsvp', name: 'RSVP management', tag: 'LIVE', d: 'Guests reply in a tap. You watch every yes, headcount and meal choice come in live.', plan: 'Celebration and above' },
+    { k: 'itin', name: 'Digital wedding itineraries', d: 'Every function, time and venue in one clear timeline with maps and reminders.', plan: 'Celebration and above' },
+    { k: 'std', name: 'Save-the-date videos', tag: 'EXCLUSIVE', d: 'A short cinematic reveal that announces your date months before the invitation.', plan: 'Included in Celebration · or <b>₹1,999</b>' },
   ];
 
   const phone = (k, pw) => {
@@ -105,11 +103,9 @@
     img.appendChild(phone(o.k));
     g.appendChild(img);
     const msg = encodeURIComponent(`Hi The Invite Affair, I'd like to know more about: ${o.name}.`);
-    g.insertAdjacentHTML('beforeend', `<h4>${o.name}</h4><p>${o.d}</p>${o.price ? `<div class="g-price"><b>${o.price}</b></div>` : '<div class="g-price">From <b>₹9,999</b></div>'}${o.sample ? `<a href="${o.sample}">See a sample website <span>→</span></a>` : `<a href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">Enquire <span>→</span></a>`}`);
+    g.insertAdjacentHTML('beforeend', `<h4>${o.name}</h4><p>${o.d}</p><div class="g-price">${o.plan}</div>${o.sample ? `<a href="${o.sample}">See a sample website <span>→</span></a>` : `<a href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">Enquire <span>→</span></a>`}`);
     grid.appendChild(g);
   });
-  // eighth tile: bundle
-  grid.insertAdjacentHTML('beforeend', `<article class="gcard rv" style="transition-delay:270ms"><div class="gcard-img" style="background:var(--mar);align-items:center;justify-content:center;padding:30px;text-align:center;color:#fff;flex-direction:column;gap:14px"><span class="eyebrow" style="color:var(--gold-l)">Bundle</span><p style="font:italic 400 30px/1.2 var(--serif);color:#fff;min-height:0;margin:0">One link.<br>Everything inside.</p></div><h4>Build your own bundle</h4><p>Combine an invitation, wedding website, RSVPs and itinerary so guests get everything in one place.</p><div class="g-price">From <b>₹15,999</b></div><a href="#start">Plan my bundle <span>→</span></a></article>`);
 
   /* ---------- header, menu, sticky CTA ---------- */
   const offStage = $('.off-stage'), wa = $('.wa-float');
@@ -295,7 +291,7 @@
     e.preventDefault();
     const f = new FormData(e.target);
     const date = f.get('d') ? new Date(f.get('d')).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }) : 'not decided yet';
-    const text = `Hi The Invite Affair, we'd like to start our invitation.\n\nNames: ${f.get('n')}\nWedding date: ${date}\nInterested in: ${f.get('f')}\nPlan: ${f.get('p')}\n\nWhen can we talk?`;
+    const text = `Hi The Invite Affair, we'd like to start our invitation.\n\nNames: ${f.get('n')}\nWedding date: ${date}\nPlan: ${f.get('p')}\n\nWhen can we talk?`;
     window.open(`https://wa.me/${WA}?text=${encodeURIComponent(text)}`, '_blank');
   });
 
