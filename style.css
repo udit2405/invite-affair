@@ -465,3 +465,19 @@ html,body{overflow-x:clip}
 .addons div{font-size:13.5px;display:flex;gap:10px}.addons b{font-weight:500;color:var(--mar)}
 @media (max-width:900px){.price-grid{grid-template-columns:1fr;max-width:480px;margin-left:auto;margin-right:auto}}
 @media (max-width:560px){.plans em{font-size:12px}.enq label{grid-column:1/-1}}
+
+/* ---------- wedding website plan ---------- */
+.site-plan{display:grid;grid-template-columns:1.1fr 1fr;margin-top:22px;border-radius:16px;overflow:hidden;background:var(--cream);text-align:left}
+.sp-img{position:relative;display:block;min-height:320px;overflow:hidden;color:#fff}
+.sp-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.sp-img:hover img{transform:scale(1.04)}
+.sp-img::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(30,10,14,.15),rgba(30,10,14,.6))}
+.sp-img span{position:absolute;z-index:1;left:0;right:0;top:42%;text-align:center;font:400 clamp(30px,4vw,48px) var(--serif)}
+.sp-img span i{font-family:var(--script);font-style:normal;color:var(--gold-l)}
+.sp-img em{position:absolute;z-index:1;left:0;right:0;bottom:22px;text-align:center;font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;font-style:normal}
+.sp-txt{padding:34px 34px 30px;display:flex;flex-direction:column}
+.site-plan ul{list-style:none;margin-bottom:24px}
+.site-plan li{font-size:14px;padding:8px 0 8px 24px;border-top:1px solid rgba(43,20,24,.12);position:relative}
+.site-plan li::before{content:"✓";position:absolute;left:0;color:var(--gold)}
+.sp-btns{display:flex;gap:10px;flex-wrap:wrap}
+@media (max-width:900px){.site-plan{grid-template-columns:1fr;max-width:480px;margin-left:auto;margin-right:auto}.sp-img{min-height:240px}.sp-txt{padding:28px 24px}.sp-btns .btn{flex:1;justify-content:center}}

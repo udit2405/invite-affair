@@ -9,7 +9,7 @@
     { k: 'anim', name: 'Animated wedding invitations', tag: 'NEW', d: 'Your story in motion: florals bloom, names write themselves and your song plays as the pages turn.' },
     { k: 'paper', name: '3D paper-craft invitations', tag: 'NEW', d: 'Layered paper arches, wax seals and pop-up scenes that feel like a real card in your hands.' },
     { k: 'wa', name: 'WhatsApp wedding invitations', d: 'A single link that opens in seconds, right from the chat. Made for the family group.' },
-    { k: 'site', name: 'Wedding websites', d: 'Your story, functions, venues, travel and stay on one private mini-site for your guests.' },
+    { k: 'site', name: 'Wedding websites', d: 'Location photos, your story, every function, venues and a shared photo and video album for all your guests.', price: '₹69,999', sample: 'sample/' },
     { k: 'rsvp', name: 'RSVP management', tag: 'LIVE', d: 'Guests reply in a tap. You watch every yes, headcount and meal choice come in live.' },
     { k: 'itin', name: 'Digital wedding itineraries', d: 'Every function, time and venue in one clear timeline with maps and reminders.' },
     { k: 'std', name: 'Save-the-date videos', tag: 'EXCLUSIVE', d: 'A short cinematic reveal that announces your date months before the invitation.' },
@@ -97,7 +97,7 @@
     img.appendChild(phone(o.k));
     g.appendChild(img);
     const msg = encodeURIComponent(`Hi The Invite Affair, I'd like to know more about: ${o.name}.`);
-    g.insertAdjacentHTML('beforeend', `<h4>${o.name}</h4><p>${o.d}</p><div class="g-price">From <b>₹9,999</b></div><a href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">Enquire <span>→</span></a>`);
+    g.insertAdjacentHTML('beforeend', `<h4>${o.name}</h4><p>${o.d}</p>${o.price ? `<div class="g-price"><b>${o.price}</b></div>` : '<div class="g-price">From <b>₹9,999</b></div>'}${o.sample ? `<a href="${o.sample}">See a sample website <span>→</span></a>` : `<a href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">Enquire <span>→</span></a>`}`);
     grid.appendChild(g);
   });
   // eighth tile: bundle
