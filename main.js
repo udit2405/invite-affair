@@ -97,11 +97,11 @@
     img.appendChild(phone(o.k));
     g.appendChild(img);
     const msg = encodeURIComponent(`Hi The Invite Affair, I'd like to know more about: ${o.name}.`);
-    g.insertAdjacentHTML('beforeend', `<h4>${o.name}</h4><p>${o.d}</p><a href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">Enquire <span>→</span></a>`);
+    g.insertAdjacentHTML('beforeend', `<h4>${o.name}</h4><p>${o.d}</p><div class="g-price">From <b>₹9,999</b></div><a href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">Enquire <span>→</span></a>`);
     grid.appendChild(g);
   });
   // eighth tile: bundle
-  grid.insertAdjacentHTML('beforeend', `<article class="gcard rv" style="transition-delay:270ms"><div class="gcard-img" style="background:var(--mar);align-items:center;justify-content:center;padding:30px;text-align:center;color:#fff;flex-direction:column;gap:14px"><span class="eyebrow" style="color:var(--gold-l)">Bundle</span><p style="font:italic 400 30px/1.2 var(--serif);color:#fff;min-height:0;margin:0">One link.<br>Everything inside.</p></div><h4>Build your own bundle</h4><p>Combine an invitation, wedding website, RSVPs and itinerary so guests get everything in one place.</p><a href="#start">Plan my bundle <span>→</span></a></article>`);
+  grid.insertAdjacentHTML('beforeend', `<article class="gcard rv" style="transition-delay:270ms"><div class="gcard-img" style="background:var(--mar);align-items:center;justify-content:center;padding:30px;text-align:center;color:#fff;flex-direction:column;gap:14px"><span class="eyebrow" style="color:var(--gold-l)">Bundle</span><p style="font:italic 400 30px/1.2 var(--serif);color:#fff;min-height:0;margin:0">One link.<br>Everything inside.</p></div><h4>Build your own bundle</h4><p>Combine an invitation, wedding website, RSVPs and itinerary so guests get everything in one place.</p><div class="g-price">From <b>₹15,999</b></div><a href="#start">Plan my bundle <span>→</span></a></article>`);
 
   /* ---------- header, menu, sticky CTA ---------- */
   const offStage = $('.off-stage'), wa = $('.wa-float');
@@ -224,12 +224,15 @@
   sc.addEventListener('pointerup', () => down = false);
   sc.addEventListener('dblclick', paintScratch);
 
+  /* plan buttons preselect the plan in the form */
+  $$('[data-plan]').forEach(b => b.addEventListener('click', () => { $('#planSel').value = b.dataset.plan; }));
+
   /* ---------- enquiry form → WhatsApp ---------- */
   $('#enq').addEventListener('submit', e => {
     e.preventDefault();
     const f = new FormData(e.target);
     const date = f.get('d') ? new Date(f.get('d')).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }) : 'not decided yet';
-    const text = `Hi The Invite Affair, we'd like to start our invitation.\n\nNames: ${f.get('n')}\nWedding date: ${date}\nInterested in: ${f.get('f')}\n\nWhen can we talk?`;
+    const text = `Hi The Invite Affair, we'd like to start our invitation.\n\nNames: ${f.get('n')}\nWedding date: ${date}\nInterested in: ${f.get('f')}\nPlan: ${f.get('p')}\n\nWhen can we talk?`;
     window.open(`https://wa.me/${WA}?text=${encodeURIComponent(text)}`, '_blank');
   });
 
