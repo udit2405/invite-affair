@@ -3,26 +3,54 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  /* ---------- hero slideshow ---------- */
+  /* ---------- hero: film first, then the location photos ---------- */
   const slides = $$('.slide'), dots = $('#slideDots'), place = $('#place');
-  let cur = 0, timer;
+  const hv = $('#heroVid'), snd = $('#heroSnd');
+  let cur = 0, timer, soundChoice = null; // soundChoice: null until the visitor decides
   slides.forEach((s, i) => {
     const b = document.createElement('button');
     b.setAttribute('aria-label', s.dataset.place);
-    b.onclick = () => { show(i); restart(); };
+    b.onclick = () => { show(i); };
     dots.appendChild(b);
   });
+  const syncSnd = () => { snd.classList.toggle('muted', hv.muted); snd.setAttribute('aria-label', hv.muted ? 'Turn sound on' : 'Turn sound off'); };
+  const playVid = () => { hv.currentTime = 0; const p = hv.play(); if (p && p.catch) p.catch(() => { hv.muted = true; syncSnd(); hv.play().catch(() => {}); }); };
+  function schedule() {
+    clearTimeout(timer);
+    if (slides[cur].dataset.video) timer = setTimeout(() => show(cur + 1), 20000); // fallback; the film's end moves on
+    else timer = setTimeout(() => show(cur + 1), 6000);
+  }
   function show(i) {
     slides[cur].classList.remove('on'); dots.children[cur].classList.remove('on');
+    if (slides[cur].dataset.video) hv.pause();
     cur = (i + slides.length) % slides.length;
     const s = slides[cur];
     s.classList.remove('on'); void s.offsetWidth; s.classList.add('on');
     dots.children[cur].classList.add('on');
+    snd.hidden = !s.dataset.video;
+    if (s.dataset.video) playVid();
     place.style.opacity = 0;
     setTimeout(() => { place.textContent = s.dataset.place; place.style.opacity = .9; }, 300);
+    schedule();
   }
-  const restart = () => { clearInterval(timer); timer = setInterval(() => show(cur + 1), 6000); };
-  dots.children[0].classList.add('on'); restart();
+  hv.addEventListener('ended', () => { if (cur === 0) show(1); });
+  // autoplay: try with sound; phones refuse, so it plays muted and the first tap switches sound on
+  hv.muted = false;
+  const first = hv.play();
+  if (first && first.then) first.then(() => { if (!hv.muted) snd.classList.remove('hint'); });
+  if (first && first.catch) first.catch(() => { hv.muted = true; syncSnd(); hv.play().catch(() => {}); });
+  syncSnd();
+  const setSound = on => { soundChoice = on ? 'on' : 'off'; hv.muted = !on; if (on) { hv.volume = 1; if (hv.paused && cur === 0) hv.play().catch(() => {}); } snd.classList.remove('hint'); syncSnd(); };
+  snd.addEventListener('click', e => { e.stopPropagation(); setSound(hv.muted); });
+  const firstTap = e => {
+    if (e.target.closest && e.target.closest('#heroSnd')) return;
+    if (soundChoice === null && hv.muted && cur === 0) setSound(true);
+    ['pointerdown', 'keydown', 'touchend'].forEach(t => removeEventListener(t, firstTap));
+  };
+  ['pointerdown', 'keydown', 'touchend'].forEach(t => addEventListener(t, firstTap, { passive: true }));
+  dots.children[0].classList.add('on'); schedule();
+  // pause the film when the hero is off screen
+  new IntersectionObserver(es => es.forEach(x => { if (cur === 0) { if (x.isIntersecting) hv.play().catch(() => {}); else hv.pause(); } }), { threshold: .2 }).observe($('#top'));
 
   /* ---------- countdown ---------- */
   const WED = new Date('2027-02-06T21:30:00+05:30').getTime();
