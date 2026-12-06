@@ -255,3 +255,17 @@ button,input,select{font:inherit}
   .lb-nav{bottom:10px;top:auto}
   .foot-names{font-size:36px}
 }
+
+/* ---------- how the album works ---------- */
+.how-album{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(20px,3vw,40px);text-align:left;background:#fff;border:1px solid rgba(176,138,74,.45);border-radius:16px;padding:clamp(22px,3vw,36px)}
+.ha-steps{list-style:none;display:flex;flex-direction:column;gap:22px}
+.ha-steps li{display:flex;gap:16px;align-items:flex-start}
+.ha-steps li>b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--mar);color:#fff;display:grid;place-items:center;font:400 17px var(--serif)}
+.ha-steps h4{font:400 20px var(--serif);color:var(--mar);margin-bottom:2px}
+.ha-steps p{font-size:13.5px;color:var(--mute)}
+.ha-domain{background:var(--cream);border-radius:12px;padding:26px 22px;display:flex;flex-direction:column;gap:10px;justify-content:center;text-align:center;align-items:center}
+.ha-domain>span{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.dom{background:#fff;border:1px solid rgba(43,20,24,.15);border-radius:40px;padding:12px 18px;font:400 clamp(15px,1.6vw,19px) var(--sans);max-width:100%;overflow-wrap:anywhere}
+.dom i{font-style:normal;margin-right:8px;font-size:13px}.dom b{font-weight:600;color:var(--mar)}
+.ha-domain small{font-size:12.5px;color:var(--mute)}
+@media (max-width:900px){.how-album{grid-template-columns:1fr}}

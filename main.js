@@ -9,7 +9,7 @@
     { k: 'anim', name: 'Animated wedding invitations', tag: 'NEW', d: 'Your story in motion: florals bloom, names write themselves and your song plays as the pages turn.' },
     { k: 'paper', name: '3D paper-craft invitations', tag: 'NEW', d: 'Layered paper arches, wax seals and pop-up scenes that feel like a real card in your hands.' },
     { k: 'wa', name: 'WhatsApp wedding invitations', d: 'A single link that opens in seconds, right from the chat. Made for the family group.' },
-    { k: 'site', name: 'Wedding websites', d: 'Location photos, your story, every function, venues and a shared photo and video album for all your guests.', price: '₹69,999', sample: 'sample/' },
+    { k: 'site', name: 'Wedding websites', d: 'Location photos, your story, every function, venues and your family album, published live on your own domain forever.', price: '₹69,999', sample: 'sample/' },
     { k: 'rsvp', name: 'RSVP management', tag: 'LIVE', d: 'Guests reply in a tap. You watch every yes, headcount and meal choice come in live.' },
     { k: 'itin', name: 'Digital wedding itineraries', d: 'Every function, time and venue in one clear timeline with maps and reminders.' },
     { k: 'std', name: 'Save-the-date videos', tag: 'EXCLUSIVE', d: 'A short cinematic reveal that announces your date months before the invitation.' },

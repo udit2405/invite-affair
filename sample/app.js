@@ -128,12 +128,12 @@
     const all = [...mine, ...SAMPLE];
     view = filter === 'All' ? all : all.filter(x => x.cat === filter);
     const ph = view.filter(x => !x.video).length, vi = view.length - ph;
-    $('#albumCount').textContent = `${ph} photo${ph === 1 ? '' : 's'} · ${vi} video${vi === 1 ? '' : 's'}${mine.length ? ` · ${mine.length} added by you` : ''}`;
+    $('#albumCount').textContent = `${ph} photo${ph === 1 ? '' : 's'} · ${vi} video${vi === 1 ? '' : 's'}`;
     $('#masonry').innerHTML = view.map((x, i) => `
-      <button class="tile${x.mine ? ' new' : ''}" data-i="${i}" aria-label="Open ${x.video ? 'video' : 'photo'} by ${esc(x.by)}">
+      <button class="tile${x.mine ? ' new' : ''}" data-i="${i}" aria-label="Open ${x.video ? 'video' : 'photo'} from ${esc(x.by)}">
         ${x.video && !x.poster ? `<video src="${x.src}" muted playsinline preload="metadata"></video>` : `<img src="${x.video ? x.poster : x.src}" alt="" loading="lazy">`}
         ${x.video ? '<span class="play">▶</span>' : ''}
-        <span class="by">${esc(x.cat)} · by ${esc(x.by)}</span>
+        <span class="by">${esc(x.cat)} · from ${esc(x.by)}</span>
       </button>`).join('');
   }
   $('#masonry').onclick = e => { const t = e.target.closest('.tile'); if (t) openLb(+t.dataset.i); };
@@ -145,7 +145,7 @@
     li = (i + view.length) % view.length;
     const x = view[li];
     lbMedia.innerHTML = x.video ? `<video src="${x.src}" controls autoplay playsinline></video>` : `<img src="${x.src}" alt="">`;
-    $('#lbCap').textContent = `${x.cat} · shared by ${x.by} · ${li + 1} of ${view.length}`;
+    $('#lbCap').textContent = `${x.cat} · from ${x.by} · ${li + 1} of ${view.length}`;
     lb.hidden = false; document.body.style.overflow = 'hidden';
   }
   const closeLb = () => { lb.hidden = true; lbMedia.innerHTML = ''; document.body.style.overflow = ''; };
@@ -167,48 +167,7 @@
     if (Math.abs(dx) > 50) openLb(li + (dx < 0 ? 1 : -1));
   });
 
-  /* uploads: kept in IndexedDB on this device (sample only) */
-  let db = null;
-  const dbReady = new Promise(res => {
-    try {
-      const r = indexedDB.open('vk-album', 1);
-      r.onupgradeneeded = () => r.result.createObjectStore('m', { keyPath: 'id' });
-      r.onsuccess = () => { db = r.result; res(); };
-      r.onerror = () => res();
-    } catch { res(); }
-  });
-  const toItem = r => ({ id: r.id, src: URL.createObjectURL(r.blob), cat: 'Guests', by: r.by, video: r.type.startsWith('video'), mine: true });
-  dbReady.then(() => {
-    if (!db) return render();
-    const q = db.transaction('m').objectStore('m').getAll();
-    q.onsuccess = () => { mine = q.result.sort((a, b) => b.ts - a.ts).map(toItem); render(); };
-    q.onerror = render;
-  });
   render();
-
-  const nameIn = $('#upName');
-  nameIn.value = localStorage.getItem('vk-name') || '';
-  function addFiles(files) {
-    files = [...files].filter(f => /^(image|video)\//.test(f.type));
-    if (!files.length) return;
-    const by = nameIn.value.trim() || 'A guest';
-    localStorage.setItem('vk-name', nameIn.value.trim());
-    const recs = files.map((f, k) => ({ id: Date.now() + '-' + k, by, type: f.type, blob: f, ts: Date.now() + k }));
-    if (db) {
-      const tx = db.transaction('m', 'readwrite');
-      recs.forEach(r => tx.objectStore('m').put(r));
-    }
-    mine = [...recs.reverse().map(toItem), ...mine];
-    filter = 'All';
-    $$('#chips button').forEach(x => x.classList.toggle('on', x.dataset.c === 'All'));
-    render();
-    $('#masonry').scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-  $('#upFile').onchange = e => { addFiles(e.target.files); e.target.value = ''; };
-  const drop = $('#drop');
-  ['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('drag'); }));
-  ['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('drag'); }));
-  drop.addEventListener('drop', e => addFiles(e.dataTransfer.files));
 
   /* ---------- rsvp ---------- */
   $('#rsvpForm').onsubmit = e => {
