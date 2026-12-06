@@ -163,12 +163,22 @@
     $('#hvVol').addEventListener('click', toggleSound);
     const fsBtn = $('#hvFs');
     const fsActive = () => document.fullscreenElement || document.webkitFullscreenElement;
+    let holder = null; // the phone is 3D-tilted, so for a window-filling view the screen is moved to <body> and put back afterwards
+    const fakeOff = () => { if (!scr.classList.contains('fake-fs')) return; scr.classList.remove('fake-fs'); document.documentElement.classList.remove('fs-lock'); if (holder) { holder.replaceWith(scr); holder = null; } };
+    const fakeOn = () => { holder = document.createComment('hero-screen'); scr.replaceWith(holder); document.body.appendChild(scr); scr.classList.add('fake-fs'); document.documentElement.classList.add('fs-lock'); };
     fsBtn.addEventListener('click', (e) => {
       e.stopPropagation();
       if (fsActive()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+      if (scr.classList.contains('fake-fs')) { fakeOff(); return; }
       const go = scr.requestFullscreen || scr.webkitRequestFullscreen;
-      if (go) go.call(scr); else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); // iPhone: the video goes full screen on its own
+      if (!go) { if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); else fakeOn(); return; } // iPhone: the video goes full screen on its own
+      let done = false;
+      const ok = () => { done = true; document.removeEventListener('fullscreenchange', ok); };
+      document.addEventListener('fullscreenchange', ok);
+      try { const p = go.call(scr); if (p && p.catch) p.catch(() => { if (!done) fakeOn(); }); } catch (_) { fakeOn(); }
+      setTimeout(() => { if (!done && !fsActive()) fakeOn(); }, 500); // browser would not enter real full screen: fill the window instead
     });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fakeOff(); });
     const togglePlay = (e) => { e.stopPropagation(); if (v.paused) { userPaused = false; play(); } else { userPaused = true; v.pause(); } };
     $('#hvPlay').addEventListener('click', togglePlay);
     scr.addEventListener('click', togglePlay);

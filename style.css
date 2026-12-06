@@ -499,8 +499,12 @@ html,body{overflow-x:clip}
 
 .hs-in{position:absolute;inset:0}
 /* full screen: the picture is shown whole (9:16, centred) and the controls are re-mapped onto it */
-#heroScreen:fullscreen,#heroScreen:-webkit-full-screen{background:#3E0F17;border-radius:0}
-#heroScreen:fullscreen .hs-in,#heroScreen:-webkit-full-screen .hs-in{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);height:min(100vh,calc(100vw / .5625));aspect-ratio:9/16}
-#heroScreen:fullscreen .hv-bar,#heroScreen:-webkit-full-screen .hv-bar{left:8.4%;width:83%}
-#heroScreen:fullscreen .hv-sound,#heroScreen:-webkit-full-screen .hv-sound{top:4%;right:5%}
+#heroScreen:fullscreen,#heroScreen:-webkit-full-screen,#heroScreen.fake-fs{background:#3E0F17;border-radius:0}
+#heroScreen.fake-fs{position:fixed!important;inset:0;width:100vw!important;height:100vh!important;height:100dvh!important;z-index:9999;transform:none}
+html.fs-lock{overflow:hidden}
+#heroScreen:fullscreen .hs-in,#heroScreen:-webkit-full-screen .hs-in,#heroScreen.fake-fs .hs-in{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);height:min(100vh,calc(100vw / .5625));aspect-ratio:9/16}
+#heroScreen:fullscreen .hv-bar,#heroScreen:-webkit-full-screen .hv-bar,#heroScreen.fake-fs .hv-bar{left:8.4%;width:83%}
+#heroScreen:fullscreen .hv-sound,#heroScreen:-webkit-full-screen .hv-sound,#heroScreen.fake-fs .hv-sound{top:4%;right:5%}
 .hv-play,.hv-vol,.hv-fs{min-width:26px}.hv-fs{left:auto;right:0}
+#heroScreen.fake-fs video{width:100%;height:100%;object-fit:cover}
+#heroScreen.fake-fs{overflow:hidden;cursor:pointer}
