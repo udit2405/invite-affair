@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Invite Affair — Digital wedding invitations by GroomFit</title>
 <meta name="description" content="Every wedding has a story. Animated invitations, 3D paper-craft invitations, WhatsApp invitations, wedding websites, RSVP management, digital itineraries and save-the-date videos — by GroomFit.">
+<link rel="canonical" href="https://udit2405.github.io/invite-affair/">
+<meta name="theme-color" content="#6B2131">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Invite Affair by GroomFit">
+<meta property="og:title" content="The Invite Affair — Digital wedding invitations by GroomFit">
+<meta property="og:description" content="Every wedding has a story. Let’s make its first impression unforgettable. Animated invitations, 3D paper-craft, WhatsApp invites, wedding websites, RSVP and save-the-date videos.">
+<meta property="og:url" content="https://udit2405.github.io/invite-affair/">
+<meta property="og:image" content="https://udit2405.github.io/invite-affair/assets/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://udit2405.github.io/invite-affair/assets/img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
@@ -79,8 +91,15 @@
 <!-- ============ OFFERINGS (phone carousel) ============ -->
 <section class="sec" id="offerings">
   <div class="sec-top"><span>The offerings</span><span>7 formats · made for one wedding at a time</span></div>
-  <h2 class="h2 rv">Seven ways to say <em>yes.</em> Every one made yours by hand.</h2>
-  <div class="rail" id="rail"><div class="rail-track" id="railTrack"></div></div>
+  <div class="off-stage">
+    <h2 class="h2 off-h">Seven ways to say <em>yes.</em> Every one made yours by hand.</h2>
+    <div class="rail" id="rail" tabindex="0" aria-label="The seven offerings, swipe or use the arrows" aria-roledescription="carousel"></div>
+    <div class="rail-ctl">
+      <button class="rail-btn" id="railPrev" type="button" aria-label="Previous offering"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="rail-mid"><b id="railName" aria-live="polite"></b><div class="rail-dots" id="railDots"></div></div>
+      <button class="rail-btn" id="railNext" type="button" aria-label="Next offering"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
 
   <div class="stats">
     <div class="stat rv"><b data-count="7">0</b><span>invitation formats, from animated to 3D paper-craft</span></div>

@@ -30,16 +30,60 @@
   mq.innerHTML = mqHTML + mqHTML + mqHTML + mqHTML;
 
   /* rail */
-  const rt = $('#railTrack');
-  [...OFFER, ...OFFER].forEach(o => {
+  const rail = $('#rail'), dotsEl = $('#railDots');
+  OFFER.forEach((o, i) => {
     const c = document.createElement('div');
     c.className = 'card-p';
+    c.setAttribute('role', 'group');
+    c.setAttribute('aria-label', `${i + 1} of ${OFFER.length}: ${o.name}`);
     c.appendChild(phone(o.k));
     const s = document.createElement('span');
-    s.textContent = o.name.replace(/ (invitations|invitation)$/i, '');
+    s.textContent = o.name;
     c.appendChild(s);
-    rt.appendChild(c);
+    rail.appendChild(c);
+    const d = document.createElement('button');
+    d.type = 'button';
+    d.setAttribute('aria-label', 'Show ' + o.name);
+    d.addEventListener('click', () => { goTo(i); pauseAuto(); });
+    dotsEl.appendChild(d);
   });
+  const cards = $$('.card-p', rail), dots = $$('button', dotsEl);
+  let active = 0;
+  const centerOf = el => el.offsetLeft + el.offsetWidth / 2 - rail.clientWidth / 2;
+  const goTo = i => { active = (i + cards.length) % cards.length; rail.scrollTo({left: centerOf(cards[active]), behavior: reduce ? 'auto' : 'smooth'}); };
+  const markActive = () => {
+    const mid = rail.scrollLeft + rail.clientWidth / 2;
+    let best = 0, bd = 1e9;
+    cards.forEach((c, i) => {
+      const cm = c.offsetLeft + c.offsetWidth / 2, d = Math.abs(cm - mid);
+      if (d < bd) { bd = d; best = i; }
+      const k = Math.min(1, d / (c.offsetWidth * 1.2));
+      c.style.setProperty('--k', k.toFixed(3));
+    });
+    active = best;
+    dots.forEach((d, i) => d.classList.toggle('on', i === best));
+    $('#railName').textContent = OFFER[best].name;
+  };
+  rail.addEventListener('scroll', () => requestAnimationFrame(markActive), {passive: true});
+  addEventListener('resize', () => { rail.scrollLeft = centerOf(cards[active]); markActive(); });
+  $('#railPrev').addEventListener('click', () => { goTo(active - 1); pauseAuto(); });
+  $('#railNext').addEventListener('click', () => { goTo(active + 1); pauseAuto(); });
+  rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { goTo(active + 1); pauseAuto(); } if (e.key === 'ArrowLeft') { goTo(active - 1); pauseAuto(); } });
+  cards.forEach((c, i) => c.addEventListener('click', () => { if (i !== active) { goTo(i); pauseAuto(); } }));
+  // mouse drag (touch already swipes natively)
+  let dragX = null, dragStart = 0, moved = false;
+  rail.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; dragX = e.clientX; dragStart = rail.scrollLeft; moved = false; rail.classList.add('drag'); });
+  addEventListener('pointermove', e => { if (dragX === null) return; const dx = e.clientX - dragX; if (Math.abs(dx) > 4) moved = true; rail.scrollLeft = dragStart - dx; });
+  addEventListener('pointerup', () => { if (dragX === null) return; dragX = null; rail.classList.remove('drag'); markActive(); goTo(active); });
+  rail.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+  // gentle autoplay; stops on any interaction for a while, and when off screen
+  let autoUntil = 0, railVisible = false;
+  const pauseAuto = () => { autoUntil = Date.now() + 12000; };
+  ['pointerdown', 'wheel', 'touchstart'].forEach(ev => rail.addEventListener(ev, pauseAuto, {passive: true}));
+  rail.addEventListener('mouseenter', pauseAuto);
+  new IntersectionObserver(e => railVisible = e[0].isIntersecting, {threshold: .5}).observe(rail);
+  if (!reduce) setInterval(() => { if (railVisible && Date.now() > autoUntil && dragX === null) goTo(active + 1); }, 3800);
+  requestAnimationFrame(() => { rail.scrollLeft = centerOf(cards[0]); markActive(); });
 
   /* grid */
   const grid = $('#grid');
@@ -60,6 +104,7 @@
   grid.insertAdjacentHTML('beforeend', `<article class="gcard rv" style="transition-delay:270ms"><div class="gcard-img" style="background:var(--mar);align-items:center;justify-content:center;padding:30px;text-align:center;color:#fff;flex-direction:column;gap:14px"><span class="eyebrow" style="color:var(--gold-l)">Bundle</span><p style="font:italic 400 30px/1.2 var(--serif);color:#fff;min-height:0;margin:0">One link.<br>Everything inside.</p></div><h4>Build your own bundle</h4><p>Combine an invitation, wedding website, RSVPs and itinerary so guests get everything in one place.</p><a href="#start">Plan my bundle <span>→</span></a></article>`);
 
   /* ---------- header, menu, sticky CTA ---------- */
+  const offStage = $('.off-stage'), wa = $('.wa-float');
   const hdr = $('#hdr'), hero = $('#top'), sticky = $('#stickyCta'), start = $('#start');
   const burger = $('#burger'), menu = $('#menu');
   const setMenu = o => { menu.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); menu.setAttribute('aria-hidden', !o); document.body.style.overflow = o ? 'hidden' : ''; hdr.style.color = o ? '#fff' : ''; };
@@ -135,7 +180,7 @@
   /* ---------- steps stacking ---------- */
   const steps = $$('.step');
   const stackSteps = () => {
-    if (innerWidth <= 1000) { steps.forEach(s => { s.style.transform = ''; s.style.filter = ''; }); return; }
+    if (innerWidth <= 900) { steps.forEach(s => { s.style.transform = ''; s.style.filter = ''; }); return; }
     steps.forEach((s, i) => {
       const n = steps[i + 1]; if (!n) return;
       const d = n.getBoundingClientRect().top - s.getBoundingClientRect().top, h = s.offsetHeight + 34;
@@ -194,7 +239,10 @@
     const y = scrollY, vh = innerHeight;
     hdr.classList.toggle('solid', y > hero.offsetHeight - 80 && !menu.classList.contains('open'));
     const st = start.getBoundingClientRect().top;
-    sticky.classList.toggle('show', y > vh * .9 && st > vh * .6);
+    const os = offStage.getBoundingClientRect();
+    const overStage = os.top < vh && os.bottom > vh - 90;
+    sticky.classList.toggle('show', y > vh * .9 && st > vh * .6 && !overStage);
+    wa.classList.toggle('hide', overStage && innerWidth < 700);
     if (!reduce) applyHero();
     stackSteps();
     stmts.forEach(({ el, spans }) => {
