@@ -7,7 +7,7 @@
   /* ---------- offerings data ---------- */
   const OFFER = [
     { k: 'paper', name: '3D paper-craft style', tag: 'UPGRADE', d: 'Layered paper arches, wax seals and pop-up scenes that feel like a real card in your hands. A style upgrade on any plan.', plan: 'Style upgrade · <b>₹1,999</b>' },
-    { k: 'site', name: 'Wedding website', d: 'Location photos, your story, every function, venues and your family album, published live on your own domain. Domain and hosting included.', plan: 'Shahi Website · <b>₹34,999</b>', sample: 'sample/' },
+    { k: 'site', name: 'Wedding website', d: 'Location photos, your story, every function, venues and your family album, published live on your own domain. Domain and hosting included for 1 year, renewable.', plan: 'Shahi Website · <b>₹34,999</b>', sample: 'sample/' },
     { k: 'rsvp', name: 'RSVP management', tag: 'LIVE', d: 'Guests reply in a tap. You watch every yes, headcount and meal choice come in live.', plan: 'Celebration and above' },
     { k: 'itin', name: 'Digital wedding itineraries', d: 'Every function, time and venue in one clear timeline with maps and reminders.', plan: 'Celebration and above' },
     { k: 'std', name: 'Save-the-date videos', tag: 'EXCLUSIVE', d: 'A short cinematic reveal that announces your date months before the invitation.', plan: 'Included in Celebration · or <b>₹1,999</b>' },

@@ -579,3 +579,15 @@ html.fs-lock{overflow:hidden}
 .addons div{justify-content:space-between;align-items:flex-start;font-size:14.5px}
 .addons b{font:500 16px var(--sans);white-space:nowrap}
 @media (max-width:900px){.addons{grid-template-columns:1fr}}
+
+/* ---------- showcase / pricing headings ---------- */
+.lead b{color:var(--mar);font-weight:600}
+.offers{margin-bottom:44px}
+
+/* ---------- mobile: sticky bar and WhatsApp button sit side by side ---------- */
+@media (max-width:768px){
+  .sticky-cta{left:14px;right:84px;bottom:14px;width:auto;transform:translateY(140px);padding:0 10px;height:56px;display:flex;align-items:center;justify-content:center;font-size:13px;letter-spacing:.1em;text-align:center}
+  .sticky-cta.show{transform:translateY(0)}
+  .wa-float{right:14px;bottom:14px;width:56px;height:56px}
+  .ftr{padding-bottom:calc(30px + 84px)}
+}
