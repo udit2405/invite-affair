@@ -488,11 +488,19 @@ html,body{overflow-x:clip}
 .hv-sound:hover{background:rgba(40,10,16,.92);transform:scale(1.05)}
 .hv-sound .off{display:none}.hv-sound.muted .on{display:none}.hv-sound.muted .off{display:inline}
 .hv-sound span{transition:opacity .3s;white-space:nowrap}.hv-sound:not(.hint) span{display:none}.hv-sound:not(.hint){padding:8px}
-.hv-bar{position:absolute;z-index:5;left:7.7%;width:84.6%;top:88.4%;height:4.6%}
+.hv-bar{position:absolute;z-index:5;left:.5%;width:99%;top:87.9%;height:5.2%}
 .hv-bar>*{position:absolute;top:0;height:100%;background:transparent;border:0;padding:0;cursor:pointer}
-.hv-play{left:0;width:12%}.hv-track{left:20%;width:63%}.hv-vol{right:0;width:12%}
-@media (hover:hover){.hv-play:hover,.hv-vol:hover{background:rgba(255,255,255,.12);border-radius:50%}}
+.hv-play{left:0;width:12%}.hv-track{left:22%;width:51%}.hv-vol{left:84%;width:9%}.hv-fs{left:93%;width:7%}
+@media (hover:hover){.hv-play:hover,.hv-vol:hover,.hv-fs:hover{background:rgba(255,255,255,.12);border-radius:50%}}
 
 .card-p .card-sample{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:40px;background:var(--gold-l);color:var(--mar-d);font:600 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;box-shadow:0 8px 20px rgba(60,16,28,.2);transition:transform .3s var(--ease),background .3s}
 .card-p .card-sample span{display:inline;transition:transform .3s var(--ease)}
 .card-p .card-sample:hover{background:#fff;transform:translateY(-2px)}.card-p .card-sample:hover span{transform:translateX(4px)}
+
+.hs-in{position:absolute;inset:0}
+/* full screen: the picture is shown whole (9:16, centred) and the controls are re-mapped onto it */
+#heroScreen:fullscreen,#heroScreen:-webkit-full-screen{background:#3E0F17;border-radius:0}
+#heroScreen:fullscreen .hs-in,#heroScreen:-webkit-full-screen .hs-in{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);height:min(100vh,calc(100vw / .5625));aspect-ratio:9/16}
+#heroScreen:fullscreen .hv-bar,#heroScreen:-webkit-full-screen .hv-bar{left:8.4%;width:83%}
+#heroScreen:fullscreen .hv-sound,#heroScreen:-webkit-full-screen .hv-sound{top:4%;right:5%}
+.hv-play,.hv-vol,.hv-fs{min-width:26px}.hv-fs{left:auto;right:0}
