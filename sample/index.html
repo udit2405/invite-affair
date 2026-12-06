@@ -150,6 +150,37 @@
     <span class="album-count" id="albumCount"></span>
   </div>
   <div class="masonry" id="masonry"></div>
+
+  <div class="locker rv" id="locker">
+    <div class="lk-info">
+      <span class="eyebrow">Private family locker</span>
+      <h3>Some photos are only for <em>close family.</em></h3>
+      <ol class="lk-steps">
+        <li><b>1</b><span>We keep the personal photos in a separate locker, away from the public album.</span></li>
+        <li><b>2</b><span>You get a 4-digit PIN and share it only with your closest people.</span></li>
+        <li><b>3</b><span>They enter the PIN here and the private gallery opens. Without it, nobody sees a thing.</span></li>
+      </ol>
+    </div>
+    <div class="lk-box">
+      <div class="lk-panel" id="lockPanel">
+        <div class="lk-ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+        <b class="lk-t">Enter the family PIN</b>
+        <div class="pin-dots" id="pinDots" aria-label="PIN entry"><i></i><i></i><i></i><i></i></div>
+        <p class="pin-msg" id="pinMsg" role="status"></p>
+        <div class="keypad" id="keypad">
+          <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+          <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+          <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+          <span></span><button data-k="0">0</button><button data-k="del" aria-label="Delete">⌫</button>
+        </div>
+        <button class="pin-hint" id="pinHint" type="button">Sample PIN is 2027. Tap here to try it.</button>
+      </div>
+      <div class="lk-open" id="privWrap" hidden>
+        <div class="lk-bar"><b>Family-only gallery</b><button class="btn-lite" id="relock" type="button">Lock again</button></div>
+        <div class="priv-grid" id="privGrid"></div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ============ RSVP ============ -->

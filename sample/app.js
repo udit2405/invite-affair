@@ -101,21 +101,16 @@
     ['img/g-safa.jpg', 'Wedding', 'Rohan'],
     ['v/w_ghoomar.mp4', 'Mehendi', 'Simran', 'img/g-ghoomar.jpg'],
     ['img/g-henna.jpg', 'Mehendi', 'Priya'],
-    ['img/g-family.jpg', 'Guests', 'Mehta family'],
     ['v/w_haldi.mp4', 'Haldi', 'Tanya', 'img/g-haldi.jpg'],
     ['img/g-mandap.jpg', 'Wedding', 'Photographer'],
     ['img/g-veil.jpg', 'Wedding', 'Ananya'],
     ['img/g-rings.jpg', 'Wedding', 'Vivaan'],
     ['v/w_phere.mp4', 'Wedding', 'Photographer', 'img/g-phere.jpg'],
-    ['img/g-lehenga.jpg', 'Guests', 'Ishita'],
-    ['img/g-bride2.jpg', 'Wedding', 'Kavya’s sister'],
-    ['img/groom2.jpg', 'Guests', 'Kabir'],
-    ['v/w_sangeet.mp4', 'Sangeet', 'Dev', 'img/g-sangeet.jpg'],
-    ['img/g-ring2.jpg', 'Guests', 'Meera']
+    ['v/w_sangeet.mp4', 'Sangeet', 'Dev', 'img/g-sangeet.jpg']
   ].map(([src, cat, by, poster]) => ({ src, cat, by, poster, video: src.endsWith('.mp4') }));
 
   let mine = [], filter = 'All', view = [];
-  const CATS = ['All', 'Haldi', 'Mehendi', 'Sangeet', 'Wedding', 'Guests'];
+  const CATS = ['All', 'Haldi', 'Mehendi', 'Sangeet', 'Wedding'];
   $('#chips').innerHTML = CATS.map(c => `<button data-c="${c}"${c === 'All' ? ' class="on"' : ''}>${c}</button>`).join('');
   $('#chips').onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
@@ -136,16 +131,17 @@
         <span class="by">${esc(x.cat)} · from ${esc(x.by)}</span>
       </button>`).join('');
   }
-  $('#masonry').onclick = e => { const t = e.target.closest('.tile'); if (t) openLb(+t.dataset.i); };
+  $('#masonry').onclick = e => { const t = e.target.closest('.tile'); if (t) openLb(+t.dataset.i, view); };
 
   /* lightbox */
   const lb = $('#lb'), lbMedia = $('#lbMedia');
-  let li = 0;
-  function openLb(i) {
-    li = (i + view.length) % view.length;
-    const x = view[li];
+  let li = 0, lbList = [];
+  function openLb(i, list) {
+    if (list) lbList = list;
+    li = (i + lbList.length) % lbList.length;
+    const x = lbList[li];
     lbMedia.innerHTML = x.video ? `<video src="${x.src}" controls autoplay playsinline></video>` : `<img src="${x.src}" alt="">`;
-    $('#lbCap').textContent = `${x.cat} · from ${x.by} · ${li + 1} of ${view.length}`;
+    $('#lbCap').textContent = `${x.cat} · from ${x.by} · ${li + 1} of ${lbList.length}`;
     lb.hidden = false; document.body.style.overflow = 'hidden';
   }
   const closeLb = () => { lb.hidden = true; lbMedia.innerHTML = ''; document.body.style.overflow = ''; };
@@ -168,6 +164,49 @@
   });
 
   render();
+
+  /* ---------- private family locker (4-digit PIN) ---------- */
+  const PIN = '2027';
+  const PRIVATE = [
+    ['img/g-family.jpg', 'Family', 'Mehta family'],
+    ['img/g-bride2.jpg', 'Family', 'Kavya’s sister'],
+    ['img/groom2.jpg', 'Family', 'Kabir'],
+    ['img/g-lehenga.jpg', 'Family', 'Ishita'],
+    ['img/g-ring2.jpg', 'Family', 'Meera'],
+    ['img/bride.jpg', 'Family', 'Kavya’s mom']
+  ].map(([src, cat, by]) => ({ src, cat, by, video: false }));
+  const lk = $('#locker'), dotsL = $$('#pinDots i'), msg = $('#pinMsg');
+  let entry = '';
+  const paintPin = () => dotsL.forEach((d, i) => d.classList.toggle('on', i < entry.length));
+  function unlock() {
+    lk.classList.add('open');
+    $('#privGrid').innerHTML = PRIVATE.map((x, i) => `<button class="tile" data-i="${i}" aria-label="Open private photo from ${esc(x.by)}"><img src="${x.src}" alt="" loading="lazy"><span class="by">Family only · from ${esc(x.by)}</span></button>`).join('');
+    $('#lockPanel').hidden = true; $('#privWrap').hidden = false;
+    $('#privWrap').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+  function enter(d) {
+    if (lk.classList.contains('open') || entry.length >= 4) return;
+    entry += d; paintPin(); msg.textContent = '';
+    if (entry.length === 4) setTimeout(() => {
+      if (entry === PIN) unlock();
+      else { lk.classList.add('shake'); msg.textContent = 'That PIN is not right. Try again.'; setTimeout(() => { lk.classList.remove('shake'); entry = ''; paintPin(); }, 450); }
+    }, 180);
+  }
+  $('#keypad').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.k === 'del') { entry = entry.slice(0, -1); paintPin(); msg.textContent = ''; }
+    else enter(b.dataset.k);
+  });
+  addEventListener('keydown', e => {
+    if (!lb.hidden || lk.classList.contains('open')) return;
+    if (!lk.matches(':hover') && !lk.contains(document.activeElement)) return;
+    if (/^\d$/.test(e.key)) enter(e.key);
+    if (e.key === 'Backspace') { entry = entry.slice(0, -1); paintPin(); }
+  });
+  $('#privGrid').onclick = e => { const t = e.target.closest('.tile'); if (t) openLb(+t.dataset.i, PRIVATE); };
+  $('#relock').onclick = () => { lk.classList.remove('open'); entry = ''; paintPin(); msg.textContent = ''; $('#lockPanel').hidden = false; $('#privWrap').hidden = true; $('#privGrid').innerHTML = ''; };
+  $('#pinHint').onclick = () => { entry = ''; paintPin(); [...PIN].forEach((d, i) => setTimeout(() => enter(d), 160 * (i + 1))); };
+
 
   /* ---------- rsvp ---------- */
   $('#rsvpForm').onsubmit = e => {
