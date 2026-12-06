@@ -40,6 +40,14 @@
     const s = document.createElement('span');
     s.textContent = o.name;
     c.appendChild(s);
+    if (o.sample) {
+      const a = document.createElement('a');
+      a.className = 'card-sample';
+      a.href = o.sample;
+      a.innerHTML = 'Check sample <span aria-hidden="true">→</span>';
+      a.setAttribute('aria-label', 'Check the sample wedding website');
+      c.appendChild(a);
+    }
     rail.appendChild(c);
     const d = document.createElement('button');
     d.type = 'button';
@@ -69,7 +77,7 @@
   $('#railPrev').addEventListener('click', () => { goTo(active - 1); pauseAuto(); });
   $('#railNext').addEventListener('click', () => { goTo(active + 1); pauseAuto(); });
   rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { goTo(active + 1); pauseAuto(); } if (e.key === 'ArrowLeft') { goTo(active - 1); pauseAuto(); } });
-  cards.forEach((c, i) => c.addEventListener('click', () => { if (i !== active) { goTo(i); pauseAuto(); } }));
+  cards.forEach((c, i) => c.addEventListener('click', e => { if (e.target.closest('.card-sample')) return; if (i !== active) { goTo(i); pauseAuto(); } }));
   // mouse drag (touch already swipes natively)
   let dragX = null, dragStart = 0, moved = false;
   rail.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; dragX = e.clientX; dragStart = rail.scrollLeft; moved = false; rail.classList.add('drag'); });
@@ -139,6 +147,34 @@
     if (e.isIntersecting) { if (!v.src && v.dataset.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause();
   }), { rootMargin: '200px' });
   $$('video.lazyvid').forEach(v => vio.observe(v));
+
+
+  /* hero video: sound + play/pause + seek */
+  (() => {
+    const v = $('#heroVid'), scr = $('#heroScreen'); if (!v || !scr) return;
+    const snd = $('#hvSound'); let userMuted = false, manualPause = false;
+    snd.classList.add('hint', 'muted');
+    const syncSound = () => { snd.classList.toggle('muted', v.muted); snd.setAttribute('aria-label', v.muted ? 'Turn sound on' : 'Turn sound off'); };
+    const setMuted = (m) => { v.muted = m; if (!m) { v.volume = 1; v.play().catch(() => {}); } syncSound(); snd.classList.remove('hint'); };
+    const toggleSound = (e) => { e && e.stopPropagation(); userMuted = !v.muted; setMuted(!v.muted); };
+    snd.addEventListener('click', toggleSound);
+    $('#hvVol').addEventListener('click', toggleSound);
+    const togglePlay = (e) => { e && e.stopPropagation(); if (v.paused) { manualPause = false; v.play().catch(() => {}); } else { manualPause = true; v.pause(); } };
+    $('#hvPlay').addEventListener('click', togglePlay);
+    scr.addEventListener('click', togglePlay);
+    // seek by clicking / dragging on the progress track
+    const tr = $('#hvTrack');
+    const seek = (e) => { const r = tr.getBoundingClientRect(); const x = (e.touches ? e.touches[0].clientX : e.clientX); if (v.duration) v.currentTime = Math.max(0, Math.min(1, (x - r.left) / r.width)) * v.duration; };
+    tr.addEventListener('click', (e) => { e.stopPropagation(); seek(e); });
+    tr.addEventListener('pointerdown', (e) => { e.stopPropagation(); tr.setPointerCapture(e.pointerId); tr.onpointermove = seek; });
+    tr.addEventListener('pointerup', () => { tr.onpointermove = null; });
+    // browsers only allow sound after a gesture: switch it on at the first tap/click/key anywhere
+    const first = () => { if (!userMuted && v.muted) setMuted(false); ['pointerdown', 'keydown', 'touchend'].forEach(t => window.removeEventListener(t, first)); };
+    ['pointerdown', 'keydown', 'touchend'].forEach(t => window.addEventListener(t, first, { passive: true }));
+    // do not auto-resume a video the visitor paused
+    v.addEventListener('play', () => { if (manualPause) v.pause(); });
+    new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting && !v.paused) { v.pause(); v.dataset.auto = '1'; } else if (e.isIntersecting && v.dataset.auto && !manualPause) { v.dataset.auto = ''; v.play().catch(() => {}); } }), { threshold: .2 }).observe(scr);
+  })();
 
   /* statement: words light up with scroll */
   const stmts = $$('.stmt-t').map(el => {
