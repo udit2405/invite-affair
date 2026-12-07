@@ -24,8 +24,10 @@ h1{font:500 84px/1.04 var(--serif);letter-spacing:-.01em;margin-top:22px}
 h1 em{color:var(--gold-l);font-weight:400}
 .light h1 em{color:var(--mar)}
 .sub{font:400 32px/1.35 var(--sans);opacity:.9;margin-top:22px}
-.foot{position:absolute;left:80px;right:80px;bottom:76px;display:flex;justify-content:center;gap:18px;align-items:center;font:500 24px var(--sans);letter-spacing:.14em;color:rgba(255,255,255,.82)}
+.foot{position:absolute;left:80px;right:80px;bottom:62px;display:flex;justify-content:center;gap:18px;align-items:center;font:500 24px var(--sans);letter-spacing:.14em;color:rgba(255,255,255,.82)}
 .light .foot{color:var(--mute)}
+.foot .logo{width:68px;height:68px;border-radius:50%;overflow:hidden;border:2px solid var(--gold-l);flex:none}
+.foot .logo img{width:100%;height:100%;display:block;transform:scale(1.14)}
 .foot b{font-weight:600;letter-spacing:.24em;text-transform:uppercase}
 .foot .dot{color:var(--gold-l)}
 .phone{width:var(--pw);height:calc(var(--pw)*2.1333);border-radius:calc(var(--pw)*.15);background:#17100f;padding:calc(var(--pw)*.034);position:relative;flex:none;
@@ -37,7 +39,8 @@ h1 em{color:var(--gold-l);font-weight:400}
 .tag{display:inline-block;font:600 22px var(--sans);letter-spacing:.2em;text-transform:uppercase;border:2px solid currentColor;padding:10px 18px;border-radius:6px}
 `;
 
-const foot = () => `<div class="foot"><b>theinviteaffair</b><span class="dot">·</span><span>groomfit.in</span></div>`;
+const LOGO = 'file://' + __dirname + '/../media/profile/profile-picture.jpg';
+const foot = () => `<div class="foot"><span class="logo"><img src="${LOGO}" alt=""></span><b>theinviteaffair</b><span class="dot">·</span><span>groomfit.in</span></div>`;
 const page = (body, extra = '') => `<!doctype html><html><head><meta charset="utf-8"><style>${BASE_CSS}${extra}</style></head><body>${body}</body></html>`;
 
 // (a) phone mockup + headline

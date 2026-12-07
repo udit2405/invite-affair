@@ -1,11 +1,11 @@
 // Usage: node render.js samples   (renders samples.js)
 //        node render.js all       (renders all 60 from spec.js)
-// Writes JPGs (<1 MB) to groomfit-website/invite-affair/assets/pinterest/
+// Writes JPGs (<1 MB) to pinterest/media/ in this repo (the website is not touched).
 const { chromium } = require('playwright-core');
 const { execFileSync } = require('child_process');
 const fs = require('fs');
 const T = require('./templates');
-const OUT = '/Users/uditsahai/groomfit-website/invite-affair/assets/pinterest/';
+const OUT = __dirname + '/../media/';
 const tmp = __dirname + '/.tmp/';
 
 const toJpg = (png, jpg) => execFileSync('python3', ['-c', `
@@ -33,9 +33,10 @@ print(sys.argv[2],im.size,os.path.getsize(sys.argv[2])//1024,'KB q',q)`, png, jp
     toJpg(tmp + 'p.png', jpg);
   };
   for (const pin of set.pins) await shoot(T[pin.layout](pin.data), 1000, 1500, OUT + 'pins/' + pin.file);
-  if (set.cover) {
-    await shoot(T.avatar(), 1000, 1000, OUT + 'profile/the-invite-affair-profile.jpg');
-    await shoot(T.cover(set.cover), 1920, 1080, OUT + 'profile/the-invite-affair-cover.jpg');
+  // Profile picture and cover come from the supplied logo, so only samples render the old ones.
+  if (set.cover && mode !== 'all') {
+    await shoot(T.avatar(), 1000, 1000, OUT + 'profile/sample-profile.jpg');
+    await shoot(T.cover(set.cover), 1920, 1080, OUT + 'profile/sample-cover.jpg');
   }
   await b.close();
 })();
