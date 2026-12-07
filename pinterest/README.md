@@ -57,3 +57,5 @@ Every sample shown uses demo names. There are no testimonials, client names or r
 ## Published so far (8 Dec 2026)
 
 9 pins are live, one per public board: ia-001, 003, 005, 007, 010, 013, 024, 031, 033. They are removed from the three pin CSVs (51 left). Running `node tools/build-docs.js` again would put them back, so remove them again before uploading. `calendar.md` and `pins.md` still list all 60.
+
+Posting progress 8 Dec: 21 more cards posted, 30 live in total. They are removed from the three pin CSVs (30 cards left, top of pins.csv is next). The 6 videos are not posted.
