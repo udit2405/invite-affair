@@ -305,7 +305,7 @@ P.forEach(p => {
   const [boardName, slug] = BOARDS[p.board];
   p.boardName = boardName;
   p.link = `${B}${p.path}?utm_source=pinterest&utm_medium=pin&utm_campaign=${slug}&utm_content=${p.id}${p.hash ? '#' + p.hash : ''}`;
-  p.mediaUrl = `${B}assets/pinterest/pins/${p.file}`;
+  p.mediaUrl = `https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/${p.file}`;
 });
 
 module.exports = { P, BOARDS };

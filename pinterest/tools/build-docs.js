@@ -5,7 +5,7 @@ const OUT = __dirname + '/../';
 const byId = Object.fromEntries(P.map(p => [p.id, p]));
 
 // 30 days, 2 pins a day. Start Monday 14 Dec 2026 (peak winter wedding season).
-const START = '2026-12-14';
+const START = '2026-12-09';
 const ORDER = [
   ['001', '014'], ['004', '005'], ['002', '013'], ['003', '007'], ['006', '025'], ['056', '027'], ['024', '043'],
   ['046', '030'], ['042', '021'], ['052', '009'], ['039', '022'], ['026', '049'], ['036', '011'], ['045', '057'],
