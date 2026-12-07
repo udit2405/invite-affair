@@ -53,3 +53,7 @@ Every sample shown uses demo names. There are no testimonials, client names or r
 **Later**
 - [ ] Month 2: post the 6 video pins (see [video-pins.md](video-pins.md)) and add Pinterest's licensed music or leave them silent.
 - [ ] Every Monday: fill in the weekly log in [tracking.md](tracking.md).
+
+## Published so far (8 Dec 2026)
+
+9 pins are live, one per public board: ia-001, 003, 005, 007, 010, 013, 024, 031, 033. They are removed from the three pin CSVs (51 left). Running `node tools/build-docs.js` again would put them back, so remove them again before uploading. `calendar.md` and `pins.md` still list all 60.
