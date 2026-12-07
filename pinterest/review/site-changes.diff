@@ -1,0 +1,402 @@
+diff --git a/invite-affair/designs/index.html b/invite-affair/designs/index.html
+index 31ac249..a07144d 100644
+--- a/invite-affair/designs/index.html
++++ b/invite-affair/designs/index.html
+@@ -8,12 +8,22 @@
+ <link rel="canonical" href="https://www.groomfit.in/invite-affair/designs/">
+ <meta name="theme-color" content="#6B2131">
+ <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+-<meta property="og:type" content="website">
++<meta property="og:type" content="article">
+ <meta property="og:site_name" content="The Invite Affair by GroomFit">
+-<meta property="og:title" content="Sample Invitation Designs — The Invite Affair">
+-<meta property="og:description" content="Sample wedding invitation videos, shown on a phone. Names are for demo only.">
++<meta property="og:locale" content="en_IN">
++<meta property="article:publisher" content="https://www.groomfit.in/invite-affair/">
++<meta property="article:author" content="The Invite Affair by GroomFit">
++<meta property="article:section" content="Wedding invitation video designs">
++<meta property="article:published_time" content="2026-12-07T04:30:41+05:30">
++<meta property="article:modified_time" content="2026-12-08T12:00:00+05:30">
++<meta property="article:tag" content="wedding invitation video"><meta property="article:tag" content="haldi invitation"><meta property="article:tag" content="sangeet invitation"><meta property="article:tag" content="save the date video">
++<meta property="og:title" content="Wedding Invitation Video Designs — The Invite Affair by GroomFit">
++<meta property="og:description" content="Nine sample wedding invitation videos, from a royal maroon shaadi invite to haldi and sangeet cards, shown on a phone the way guests see them. Every invite is a WhatsApp link + MP4. Demo names only. From ₹3,999.">
+ <meta property="og:url" content="https://www.groomfit.in/invite-affair/designs/">
+-<meta property="og:image" content="https://www.groomfit.in/invite-affair/assets/img/og.jpg">
++<meta property="og:image" content="https://www.groomfit.in/invite-affair/assets/pinterest/pins/shaadi-invitation-design-09.jpg">
++<meta property="og:image:width" content="1000"><meta property="og:image:height" content="1500">
++<meta property="og:image:alt" content="Sample wedding invitation video Design 09, The Shaadi Invite, on a phone (demo names).">
++<meta name="twitter:card" content="summary_large_image">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+@@ -183,9 +193,10 @@
+ 
+ <footer class="dz-ftr">
+   <p><b>Disclaimer:</b> All invitations on this page are demonstrations. Names, initials, dates and venues shown are for demonstration only and do not advertise any real event or booking. Sample footage and photographs are used for demonstration only and are not part of any client’s order.</p>
+-  <p>© 2026 The Invite Affair by GroomFit · <a href="../terms/">Terms</a> · <a href="../privacy/">Privacy</a></p>
++  <p>© 2026 The Invite Affair by GroomFit · <a href="../terms/">Terms</a> · <a href="../privacy/">Privacy</a> · <!-- replace with the real Pinterest profile URL --><a href="https://www.pinterest.com/theinviteaffair/" target="_blank" rel="noopener" aria-label="The Invite Affair on Pinterest">Pinterest</a></p>
+ </footer>
+ 
++<script src="../pin-src.js?v=1"></script>
+ <script>
+ (function(){
+   var cards=[].slice.call(document.querySelectorAll('[data-video]'));
+diff --git a/invite-affair/index.html b/invite-affair/index.html
+index f475d0c..45e118b 100644
+--- a/invite-affair/index.html
++++ b/invite-affair/index.html
+@@ -7,14 +7,27 @@
+ <meta name="description" content="Every wedding has a story. Invitations that arrive as a WhatsApp link plus an MP4 video, with RSVP, itineraries, save-the-date videos, 3D paper-craft style and full wedding websites, by GroomFit. Plans from ₹3,999.">
+ <link rel="canonical" href="https://www.groomfit.in/invite-affair/">
+ <meta name="theme-color" content="#6B2131">
++<!-- paste Pinterest verification tag here (<meta name="p:domain_verify" content="...">).
++     Note: Pinterest verifies the domain's home page, not this folder. groomfit.in is already
++     claimed (tag in /index.html), so only use this if the site moves to its own domain or subdomain. -->
+ <link rel="icon" href="favicon.svg" type="image/svg+xml">
+-<meta property="og:type" content="website">
++<meta property="og:type" content="article">
+ <meta property="og:site_name" content="The Invite Affair by GroomFit">
++<meta property="og:locale" content="en_IN">
++<meta property="article:publisher" content="https://www.groomfit.in/invite-affair/">
++<meta property="article:author" content="The Invite Affair by GroomFit">
++<meta property="article:section" content="Digital wedding invitations">
++<meta property="article:published_time" content="2026-12-07T02:19:56+05:30">
++<meta property="article:modified_time" content="2026-12-08T12:00:00+05:30">
++<meta property="article:tag" content="wedding invitation video"><meta property="article:tag" content="WhatsApp wedding invitation"><meta property="article:tag" content="wedding website India">
+ <meta property="og:title" content="The Invite Affair — Digital wedding invitations by GroomFit">
+ <meta property="og:description" content="Every wedding has a story. Let’s make its first impression unforgettable. Three ways to invite: Invite, Celebration and Shahi Website. From ₹3,999.">
+ <meta property="og:url" content="https://www.groomfit.in/invite-affair/">
+ <meta property="og:image" content="https://www.groomfit.in/invite-affair/assets/img/og.jpg">
+ <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
++<meta property="og:image:alt" content="The Invite Affair by GroomFit: a phone showing a digital wedding invitation on a maroon background.">
++<meta name="twitter:title" content="The Invite Affair — Digital wedding invitations by GroomFit">
++<meta name="twitter:description" content="WhatsApp link + MP4 video invitations, RSVP, save-the-date videos and wedding websites. From ₹3,999.">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:image" content="https://www.groomfit.in/invite-affair/assets/img/og.jpg">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+@@ -315,6 +328,8 @@
+         <a class="ftr-wa" aria-label="Chat on WhatsApp" title="WhatsApp" href="https://wa.me/919588859960?text=Hi%20The%20Invite%20Affair%2C%20I%27d%20like%20to%20know%20more%20about%20your%20invitations." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+         <a class="ftr-wa ftr-alt" href="tel:+919588859960" aria-label="Call us on +91 95888 59960" title="Call us"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+         <a class="ftr-wa ftr-alt" href="mailto:groomfit.in@gmail.com?subject=Wedding%20invitation%20enquiry%20-%20The%20Invite%20Affair" aria-label="Email us at groomfit.in@gmail.com" title="Email us"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
++        <!-- replace with the real Pinterest profile URL once the account exists -->
++        <a class="ftr-wa ftr-alt" href="https://www.pinterest.com/theinviteaffair/" target="_blank" rel="noopener" aria-label="The Invite Affair on Pinterest" title="Pinterest"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.7 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.6-1.8-4.3-4.5-4.3-3 0-4.8 2.3-4.8 4.6 0 .9.3 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.4-.6-2.2-2.6-2.2-4.2 0-3.4 2.5-6.6 7.2-6.6 3.8 0 6.7 2.7 6.7 6.3 0 3.7-2.3 6.8-5.6 6.8-1.1 0-2.1-.6-2.5-1.3l-.7 2.6c-.2 1-.9 2.2-1.4 2.9A10 10 0 1 0 12 2z"/></svg></a>
+       </div>
+     </div>
+     <nav class="ftr-col" aria-label="Explore"><h5>Explore</h5><a href="#offerings">Offerings</a><a href="#pricing">Pricing</a><a href="designs/">Sample designs</a><a href="sample/">Sample website</a><a href="#faq">FAQ</a></nav>
+@@ -344,7 +359,7 @@
+   <div class="wa-h"><i class="wa-bk">‹</i><i class="wa-av"></i><div><b>Kavya ❤</b><span>online</span></div></div>
+   <div class="wa-body">
+     <div class="wa-m in w1">Sending you something special 💌</div>
+-    <div class="wa-m in w2 card"><img src="assets/img/inv_4.2.jpg" alt=""><div><b>Vivaan &amp; Kavya · Wedding</b><span>theinviteaffair.com/vivaan-kavya</span></div><p>You are invited! Tap to open ✨</p></div>
++    <div class="wa-m in w2 card"><img src="assets/img/inv_4.2.jpg" alt="" data-pin-description="WhatsApp wedding invitation: one link that opens on any phone, no app, no login, plus an MP4 video. Demo couple Vivaan &amp; Kavya. The Invite Affair by GroomFit, plans from ₹3,999."><div><b>Vivaan &amp; Kavya · Wedding</b><span>theinviteaffair.com/vivaan-kavya</span></div><p>You are invited! Tap to open ✨</p></div>
+     <div class="wa-m out w3">Opened it! It’s beautiful 😍<em>✓✓</em></div>
+     <div class="wa-m out w4">Sending to the whole family 🙏<em>✓✓</em></div>
+   </div>
+@@ -357,7 +372,7 @@
+     <div class="st-hero" style="background-image:url(assets/img/palace.jpg)"><small>We’re getting married</small><b>Vivaan &amp; Kavya</b><span>6 February 2027</span></div>
+     <div class="st-cd"><div><b>64</b>days</div><div><b>11</b>hrs</div><div><b>32</b>min</div></div>
+     <div class="st-h">Our story</div><div class="st-p"><i></i><i></i><i style="width:60%"></i></div>
+-    <div class="st-ph"><img src="assets/img/w_family.jpg" alt=""><img src="assets/img/w_rings.jpg" alt=""></div>
++    <div class="st-ph"><img src="assets/img/w_family.jpg" alt="" data-pin-description="Wedding website idea: your story, every function, venues, RSVP and a live family album on your own domain. Sample by The Invite Affair by GroomFit (demo couple)."><img src="assets/img/w_rings.jpg" alt="" data-pin-description="Wedding website with a countdown, functions and RSVP. Shahi Website plan ₹34,999 with domain and 1 year of hosting. The Invite Affair by GroomFit (demo couple)."></div>
+     <div class="st-h">The functions</div>
+     <div class="st-ev"><b>Haldi</b><span>4 Feb · 10:30 AM</span></div><div class="st-ev"><b>Mehendi</b><span>4 Feb · 4:00 PM</span></div><div class="st-ev"><b>Sangeet</b><span>5 Feb · 7:30 PM</span></div><div class="st-ev"><b>Pheras</b><span>6 Feb · 9:30 PM</span></div>
+     <div class="st-h">Travel &amp; stay</div><div class="st-p"><i></i><i style="width:70%"></i></div>
+@@ -393,6 +408,7 @@
+   <div class="sd-t"><small>Save the date</small><b>6 · 2 · 27</b><span>Vivaan &amp; Kavya</span></div>
+ </div></template>
+ 
+-<script src="main.js?v=2"></script>
++<script src="pin-src.js?v=1"></script>
++<script src="main.js?v=3"></script>
+ </body>
+ </html>
+diff --git a/invite-affair/main.js b/invite-affair/main.js
+index ac219a1..4e9842c 100644
+--- a/invite-affair/main.js
++++ b/invite-affair/main.js
+@@ -258,7 +258,8 @@
+     const f = new FormData(e.target);
+     const date = f.get('d') ? new Date(f.get('d')).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }) : 'not decided yet';
+     const text = `Hi The Invite Affair, we'd like to start our invitation.\n\nNames: ${f.get('n')}\nWedding date: ${date}\nPlan: ${f.get('p')}\n\nBest time for a short call: (please type your preferred day and time here)`;
+-    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(text)}`, '_blank');
++    const msg = window.iaLeadText ? window.iaLeadText(text) : text; // adds "I found you on Pinterest" for Pinterest visitors
++    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, '_blank');
+   });
+ 
+   /* ---------- scroll handler ---------- */
+diff --git a/invite-affair/privacy/index.html b/invite-affair/privacy/index.html
+index 34307a6..ffa008d 100644
+--- a/invite-affair/privacy/index.html
++++ b/invite-affair/privacy/index.html
+@@ -6,6 +6,13 @@
+ <title>Privacy Policy · The Invite Affair by GroomFit</title>
+ <meta name="description" content="How The Invite Affair by GroomFit collects, uses and protects your details and your guests’ details.">
+ <link rel="canonical" href="https://www.groomfit.in/invite-affair/privacy/">
++<meta property="og:type" content="website">
++<meta property="og:site_name" content="The Invite Affair by GroomFit">
++<meta property="og:title" content="Privacy Policy · The Invite Affair by GroomFit">
++<meta property="og:description" content="How The Invite Affair by GroomFit collects, uses and protects your details and your guests’ details.">
++<meta property="og:url" content="https://www.groomfit.in/invite-affair/privacy/">
++<meta property="og:image" content="https://www.groomfit.in/invite-affair/assets/img/og.jpg">
++<meta property="og:locale" content="en_IN">
+ <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+@@ -62,5 +69,6 @@
+   <div class="lg-help"><b>Questions about this page?</b><p>Message us on WhatsApp and a real person will reply.</p><a class="lg-btn" href="https://wa.me/919588859960" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+ </main>
+ <footer class="lg-foot"><span>© 2026 The Invite Affair by GroomFit</span><span><a href="../terms/">Terms</a> · <a href="../privacy/">Privacy</a> · <a href="../refund-policy/">Refunds</a></span></footer>
++<script src="../pin-src.js?v=1"></script>
+ </body>
+ </html>
+diff --git a/invite-affair/refund-policy/index.html b/invite-affair/refund-policy/index.html
+index 00cae72..28e9af3 100644
+--- a/invite-affair/refund-policy/index.html
++++ b/invite-affair/refund-policy/index.html
+@@ -6,6 +6,13 @@
+ <title>Refund & Cancellation Policy · The Invite Affair by GroomFit</title>
+ <meta name="description" content="When refunds apply if you cancel or if The Invite Affair by GroomFit cannot deliver.">
+ <link rel="canonical" href="https://www.groomfit.in/invite-affair/refund-policy/">
++<meta property="og:type" content="website">
++<meta property="og:site_name" content="The Invite Affair by GroomFit">
++<meta property="og:title" content="Refund &amp; Cancellation Policy · The Invite Affair by GroomFit">
++<meta property="og:description" content="When refunds apply if you cancel or if The Invite Affair by GroomFit cannot deliver.">
++<meta property="og:url" content="https://www.groomfit.in/invite-affair/refund-policy/">
++<meta property="og:image" content="https://www.groomfit.in/invite-affair/assets/img/og.jpg">
++<meta property="og:locale" content="en_IN">
+ <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+@@ -54,5 +61,6 @@
+   <div class="lg-help"><b>Questions about this page?</b><p>Message us on WhatsApp and a real person will reply.</p><a class="lg-btn" href="https://wa.me/919588859960" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+ </main>
+ <footer class="lg-foot"><span>© 2026 The Invite Affair by GroomFit</span><span><a href="../terms/">Terms</a> · <a href="../privacy/">Privacy</a> · <a href="../refund-policy/">Refunds</a></span></footer>
++<script src="../pin-src.js?v=1"></script>
+ </body>
+ </html>
+diff --git a/invite-affair/sample/app.js b/invite-affair/sample/app.js
+index 2c24977..81241d2 100644
+--- a/invite-affair/sample/app.js
++++ b/invite-affair/sample/app.js
+@@ -85,7 +85,7 @@
+   ];
+   $('#evGrid').innerHTML = EVENTS.map((e, i) => `
+     <article class="ev rv">
+-      <div class="ev-img"><img src="${e.img}" alt="${e.n}" loading="lazy"><b><span>${e.d}</span>${e.m}</b></div>
++      <div class="ev-img"><img src="${e.img}" alt="${e.n}" loading="lazy" data-pin-description="${e.n} on a wedding website: date, time, venue and dress code (${esc(e.dress)}). Sample by The Invite Affair by GroomFit, demo couple."><b><span>${e.d}</span>${e.m}</b></div>
+       <div class="ev-body">
+         <h3>${e.n}</h3>
+         <div class="ev-t">${e.day} · ${e.t}</div>
+@@ -117,7 +117,7 @@
+   ];
+   $('#venGrid').innerHTML = VENUES.map(v => `
+     <article class="ven rv">
+-      <div class="v-img"><img src="${v.img}" alt="${v.n}" loading="lazy"></div>
++      <div class="v-img"><img src="${v.img}" alt="${v.n}" loading="lazy" data-pin-description="Wedding website venues page: ${v.n}, Udaipur, with maps and travel tips for guests. Sample by The Invite Affair by GroomFit."></div>
+       <h3>${v.n}</h3><div class="v-for">${v.f}</div>
+       <p>${v.p}</p>
+       <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.q)}" target="_blank" rel="noopener">Open in Google Maps →</a>
+diff --git a/invite-affair/sample/index.html b/invite-affair/sample/index.html
+index dc6fd51..bab7990 100644
+--- a/invite-affair/sample/index.html
++++ b/invite-affair/sample/index.html
+@@ -6,10 +6,24 @@
+ <title>Vivaan &amp; Kavya · 6 February 2027 · Udaipur — Sample wedding website by The Invite Affair</title>
+ <meta name="description" content="A sample wedding website by The Invite Affair by GroomFit: location photos, the couple, their story, every celebration, venues with maps, a shared photo and video album, and RSVP.">
+ <meta name="theme-color" content="#4A1421">
++<link rel="canonical" href="https://www.groomfit.in/invite-affair/sample/">
++<meta property="og:type" content="article">
++<meta property="og:site_name" content="The Invite Affair by GroomFit">
++<meta property="og:url" content="https://www.groomfit.in/invite-affair/sample/">
++<meta property="og:locale" content="en_IN">
++<meta property="article:publisher" content="https://www.groomfit.in/invite-affair/">
++<meta property="article:author" content="The Invite Affair by GroomFit">
++<meta property="article:section" content="Wedding websites">
++<meta property="article:published_time" content="2026-12-07T02:19:56+05:30">
++<meta property="article:modified_time" content="2026-12-08T12:00:00+05:30">
++<meta property="article:tag" content="wedding website India"><meta property="article:tag" content="wedding website with RSVP"><meta property="article:tag" content="family wedding album"><meta property="article:tag" content="NRI wedding website">
+ <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+ <meta property="og:title" content="Sample wedding website · The Invite Affair by GroomFit">
+ <meta property="og:description" content="See how your own wedding website could look: story, celebrations, venues, your family album on your own domain, and RSVP. ₹34,999 with domain and hosting included for a year.">
+-<meta property="og:image" content="https://www.groomfit.in/invite-affair/sample/img/loc-sunset.jpg">
++<meta property="og:image" content="https://www.groomfit.in/invite-affair/assets/pinterest/pins/wedding-website-india-own-domain.jpg">
++<meta property="og:image:width" content="1000"><meta property="og:image:height" content="1500">
++<meta property="og:image:alt" content="Sample wedding website for demo couple Vivaan and Kavya on a phone, with countdown and RSVP.">
++<meta name="twitter:card" content="summary_large_image">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+@@ -64,14 +78,14 @@
+   <h2 class="h2 rv">Two families, <em>one celebration.</em></h2>
+   <div class="couple-grid">
+     <article class="person rv">
+-      <div class="ph"><img src="img/bride.jpg" alt="Kavya" loading="lazy"></div>
++      <div class="ph"><img src="img/bride.jpg" alt="Kavya" loading="lazy" data-pin-description="Wedding website idea: introduce the bride and groom with a photo and a few lines each. Sample wedding website by The Invite Affair by GroomFit (demo couple Vivaan &amp; Kavya)."></div>
+       <h3>Kavya Sharma</h3>
+       <p class="role">The bride</p>
+       <p>Architect, chai loyalist and the one who plans every trip down to the last ghat. Daughter of Mr. &amp; Mrs. Rajesh Sharma, Jaipur.</p>
+     </article>
+-    <div class="amp rv"><img src="img/couple.jpg" alt="Vivaan and Kavya together" loading="lazy"></div>
++    <div class="amp rv"><img src="img/couple.jpg" alt="Vivaan and Kavya together" loading="lazy" data-pin-description="Wedding website for Indian weddings: the couple, your story, every celebration, venues, a live family album and RSVP on your own domain. Sample by The Invite Affair by GroomFit (demo couple)."></div>
+     <article class="person rv">
+-      <div class="ph"><img src="img/groom.jpg" alt="Vivaan" loading="lazy"></div>
++      <div class="ph"><img src="img/groom.jpg" alt="Vivaan" loading="lazy" data-pin-description="Wedding website idea: introduce the bride and groom with a photo and a few lines each. Sample wedding website by The Invite Affair by GroomFit (demo couple Vivaan &amp; Kavya)."></div>
+       <h3>Vivaan Mehta</h3>
+       <p class="role">The groom</p>
+       <p>Product designer, weekend cook and the one who still gets lost on every trip. Son of Mr. &amp; Mrs. Anil Mehta, Udaipur.</p>
+@@ -85,19 +99,19 @@
+   <h2 class="h2 rv">From a borrowed umbrella <em>to forever.</em></h2>
+   <div class="timeline">
+     <article class="ch rv">
+-      <div class="ch-img"><img src="img/g-ring2.jpg" alt="" loading="lazy"></div>
++      <div class="ch-img"><img data-pin-description="Wedding website idea: tell your love story as a timeline, from the first hello to forever. Sample by The Invite Affair by GroomFit (demo couple)." src="img/g-ring2.jpg" alt="" loading="lazy"></div>
+       <div class="ch-txt"><em>2019 · Mumbai</em><h3>The first hello</h3><p>A monsoon evening, one umbrella and two strangers waiting for the same cab. Kavya borrowed it. Vivaan never got it back, and never asked.</p></div>
+     </article>
+     <article class="ch rv">
+-      <div class="ch-img"><img src="img/g-dance.jpg" alt="" loading="lazy"></div>
++      <div class="ch-img"><img data-pin-description="Wedding website idea: tell your love story as a timeline, from the first hello to forever. Sample by The Invite Affair by GroomFit (demo couple)." src="img/g-dance.jpg" alt="" loading="lazy"></div>
+       <div class="ch-txt"><em>2021 · Goa</em><h3>The first trip</h3><p>Three friends were meant to come. Two cancelled. The beach shacks, the scooter rides and a very long sunset did the rest.</p></div>
+     </article>
+     <article class="ch rv">
+-      <div class="ch-img"><img src="img/g-rings.jpg" alt="" loading="lazy"></div>
++      <div class="ch-img"><img data-pin-description="Wedding website idea: tell your love story as a timeline, from the first hello to forever. Sample by The Invite Affair by GroomFit (demo couple)." src="img/g-rings.jpg" alt="" loading="lazy"></div>
+       <div class="ch-txt"><em>2025 · Udaipur</em><h3>The question</h3><p>On a boat on Lake Pichola, with the City Palace lit up behind them, Vivaan finally returned the umbrella. The ring was tied to its handle.</p></div>
+     </article>
+     <article class="ch rv">
+-      <div class="ch-img"><img src="img/couple.jpg" alt="" loading="lazy"></div>
++      <div class="ch-img"><img data-pin-description="Wedding website idea: tell your love story as a timeline, from the first hello to forever. Sample by The Invite Affair by GroomFit (demo couple)." src="img/couple.jpg" alt="" loading="lazy"></div>
+       <div class="ch-txt"><em>2027 · Udaipur</em><h3>Forever, by the lake</h3><p>And now we come back to where we said yes, with everyone we love. We cannot wait to celebrate with you.</p></div>
+     </article>
+   </div>
+@@ -222,7 +236,7 @@
+     <a class="btn btn-gold" href="https://wa.me/919588859960?text=Hi%20The%20Invite%20Affair%2C%20I%20saw%20the%20sample%20wedding%20website%20and%20would%20like%20one%20for%20our%20wedding%20(%E2%82%B934%2C999)." target="_blank" rel="noopener">Get your wedding website · ₹34,999</a>
+     <a class="foot-back" href="../">← Back to The Invite Affair</a>
+   </div>
+-  <nav class="foot-links" aria-label="Legal and contact"><a href="../terms/">Terms &amp; Conditions</a><a href="../privacy/">Privacy Policy</a><a href="../refund-policy/">Refund &amp; Cancellation</a><a href="https://wa.me/919588859960" target="_blank" rel="noopener">WhatsApp +91 95888 59960</a></nav>
++  <nav class="foot-links" aria-label="Legal and contact"><a href="../terms/">Terms &amp; Conditions</a><a href="../privacy/">Privacy Policy</a><a href="../refund-policy/">Refund &amp; Cancellation</a><a href="https://wa.me/919588859960" target="_blank" rel="noopener">WhatsApp +91 95888 59960</a><!-- replace with the real Pinterest profile URL --><a href="https://www.pinterest.com/theinviteaffair/" target="_blank" rel="noopener" aria-label="The Invite Affair on Pinterest">Pinterest</a></nav>
+   <details class="foot-credits"><summary>Photo &amp; footage credits</summary><small>Names, story and details are a demonstration. Photos: Wikimedia Commons — Vyacheslav Argenberg (CC BY 4.0), Navneet Sharma (CC BY-SA 4.0), Hirumon (CC BY 3.0), Jakub Hałun (CC BY-SA 4.0). Couple and celebration photos and videos: Pexels (free licence). Map © OpenStreetMap contributors.</small></details>
+   <p class="foot-copy">© 2026 The Invite Affair by GroomFit. All rights reserved.</p>
+ </footer>
+@@ -236,6 +250,7 @@
+   <p class="lb-cap" id="lbCap"></p>
+ </div>
+ 
+-<script src="app.js?v=7"></script>
++<script src="../pin-src.js?v=1"></script>
++<script src="app.js?v=8"></script>
+ </body>
+ </html>
+diff --git a/invite-affair/terms/index.html b/invite-affair/terms/index.html
+index cf3cf5c..baf3f6d 100644
+--- a/invite-affair/terms/index.html
++++ b/invite-affair/terms/index.html
+@@ -6,6 +6,13 @@
+ <title>Terms & Conditions · The Invite Affair by GroomFit</title>
+ <meta name="description" content="The terms for booking and using The Invite Affair by GroomFit digital wedding invitations, wedding websites and RSVP services.">
+ <link rel="canonical" href="https://www.groomfit.in/invite-affair/terms/">
++<meta property="og:type" content="website">
++<meta property="og:site_name" content="The Invite Affair by GroomFit">
++<meta property="og:title" content="Terms &amp; Conditions · The Invite Affair by GroomFit">
++<meta property="og:description" content="The terms for booking and using The Invite Affair by GroomFit digital wedding invitations, wedding websites and RSVP services.">
++<meta property="og:url" content="https://www.groomfit.in/invite-affair/terms/">
++<meta property="og:image" content="https://www.groomfit.in/invite-affair/assets/img/og.jpg">
++<meta property="og:locale" content="en_IN">
+ <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+@@ -86,5 +93,6 @@
+   <div class="lg-help"><b>Questions about this page?</b><p>Message us on WhatsApp and a real person will reply.</p><a class="lg-btn" href="https://wa.me/919588859960" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+ </main>
+ <footer class="lg-foot"><span>© 2026 The Invite Affair by GroomFit</span><span><a href="../terms/">Terms</a> · <a href="../privacy/">Privacy</a> · <a href="../refund-policy/">Refunds</a></span></footer>
++<script src="../pin-src.js?v=1"></script>
+ </body>
+ </html>
+diff --git a/invite-affair/pin-src.js b/invite-affair/pin-src.js
+new file mode 100644
+index 0000000..0434acd
+--- /dev/null
++++ b/invite-affair/pin-src.js
+@@ -0,0 +1,83 @@
++/* Pinterest lead tagging for The Invite Affair.
++   A visitor who arrives with utm_source=pinterest (or from a pinterest.* / pin.it referrer) is remembered
++   for 7 days in this browser. Every WhatsApp enquiry they start then opens with
++   "Hi, I found you on Pinterest (ref ia-0xx)." so Pinterest leads can be counted in WhatsApp.
++   Nothing is sent anywhere: it only rewrites the wa.me message text. Everything else stays as it was. */
++(function () {
++  var KEY = 'ia_src', DAYS = 7, LEAD = 'Hi, I found you on Pinterest';
++  var store = null;
++  try { store = window.localStorage; } catch (e) {}
++
++  function remember() {
++    if (!store) return;
++    try {
++      var q = new URLSearchParams(location.search), s = (q.get('utm_source') || '').toLowerCase();
++      var ref = '';
++      try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
++      var fromPin = s === 'pinterest' || (!s && /(^|\.)(pinterest\.[a-z.]+|pin\.it)$/i.test(ref));
++      if (fromPin) store.setItem(KEY, JSON.stringify({ t: Date.now(), c: (q.get('utm_content') || '').slice(0, 20) }));
++      else if (s) store.removeItem(KEY); // arrived from another tagged campaign: that one wins
++    } catch (e) {}
++  }
++  function source() {
++    if (!store) return null;
++    try {
++      var v = JSON.parse(store.getItem(KEY) || 'null');
++      if (v && Date.now() - v.t < DAYS * 864e5) return v;
++    } catch (e) {}
++    return null;
++  }
++  // "Hi The Invite Affair, I'd like to know more…" -> "Hi, I found you on Pinterest (ref ia-014). I'd like to know more…"
++  function leadText(text) {
++    var v = source();
++    text = text || '';
++    if (!v || text.indexOf(LEAD) === 0) return text;
++    var body = text.replace(/^Hi,?\s*(The Invite Affair)?,?\s*/i, '');
++    if (body) body = body.charAt(0).toUpperCase() + body.slice(1);
++    else body = 'I’d like to know more about your invitations.';
++    return LEAD + (v.c ? ' (ref ' + v.c + ')' : '') + '. ' + body;
++  }
++  function tagLink(a) {
++    try {
++      var u = new URL(a.href);
++      if (!/^(wa\.me|api\.whatsapp\.com)$/i.test(u.hostname)) return;
++      var t = leadText(u.searchParams.get('text') || '');
++      if (!t) return;
++      u.searchParams.delete('text');
++      var rest = u.search ? u.search.slice(1) + '&' : '';
++      a.href = u.origin + u.pathname + '?' + rest + 'text=' + encodeURIComponent(t);
++    } catch (e) {}
++  }
++  function tagAll() { if (source()) [].forEach.call(document.querySelectorAll('a[href*="wa.me/"], a[href*="api.whatsapp.com/"]'), tagLink); }
++
++  // Landing links like /invite-affair/?utm_…#pricing: the browser jumps to the anchor before the page
++  // scripts build the sections above it and before lazy images load, so the jump goes stale. Re-align
++  // after load, unless the visitor has already started scrolling.
++  function landOnHash() {
++    var id = '';
++    try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
++    if (!id) return;
++    var touched = false, stop = function () { touched = true; };
++    ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (t) { window.addEventListener(t, stop, { once: true, passive: true }); });
++    var go = function () {
++      var el = document.getElementById(id);
++      if (!el || touched) return;
++      var root = document.documentElement, prev = root.style.scrollBehavior;
++      root.style.scrollBehavior = 'auto'; // the site uses smooth scrolling; this correction should be instant
++      el.scrollIntoView({ block: 'start' });
++      root.style.scrollBehavior = prev;
++    };
++    var run = function () { go(); setTimeout(go, 350); setTimeout(go, 1000); setTimeout(go, 2000); };
++    if (document.readyState === 'complete') run(); else window.addEventListener('load', run);
++  }
++
++  remember();
++  landOnHash();
++  window.iaLeadText = leadText; // used by the enquiry form in main.js
++  // links added later by scripts are tagged at click time
++  document.addEventListener('click', function (e) {
++    var a = e.target && e.target.closest && e.target.closest('a[href*="wa.me/"], a[href*="api.whatsapp.com/"]');
++    if (a && source()) tagLink(a);
++  }, true);
++  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tagAll); else tagAll();
++})();
