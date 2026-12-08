@@ -58,4 +58,4 @@ Every sample shown uses demo names. There are no testimonials, client names or r
 
 9 pins are live, one per public board: ia-001, 003, 005, 007, 010, 013, 024, 031, 033. They are removed from the three pin CSVs (51 left). Running `node tools/build-docs.js` again would put them back, so remove them again before uploading. `calendar.md` and `pins.md` still list all 60.
 
-Posting progress 8 Dec: 35 cards live, 25 left (they are the rows in pins.csv). The 6 videos are not posted.
+Posting progress 8 Dec: all 60 image cards published; the card CSVs are now empty, so do not upload them. Still to do by hand: 6 videos, profile picture, cover. Do not re-run tools/build-docs.js without care: it would put posted rows back into the CSVs.
