@@ -17,7 +17,7 @@ Daily habit, about 10 minutes: re-save one older pin to a second relevant board,
 |---|---|---|---|---|
 | 1 | Wed 2026-12-09 | 7:30 PM | ia-001: WhatsApp Wedding Invitation: No App, No Login, Just One Link | WhatsApp Wedding Invitations |
 | 1 | Wed 2026-12-09 | 9:30 PM | ia-014: Shaadi Invitation Video: Your Wedding Film in a Royal Maroon Card | Indian Wedding Invitation Video Ideas |
-| 2 | Thu 2026-12-10 | 7:30 PM | ia-004: Wedding E-Invite Price in India: Invite ₹3,999, Celebration ₹11,999, Website ₹34,999 | Indian Wedding Planning Checklist |
+| 2 | Thu 2026-12-10 | 7:30 PM | ia-004: Wedding E-Invite Price in India: Invite ₹3,999, Celebration ₹9,999, Website ₹18,999 | Indian Wedding Planning Checklist |
 | 2 | Thu 2026-12-10 | 9:30 PM | ia-005: Haldi Invitation Video: Your Haldi Film in a Turmeric-Yellow Card | Haldi & Mehendi Invites |
 | 3 | Fri 2026-12-11 | 7:30 PM | ia-002: Digital Wedding Card vs Printed Card: One Card per Function, or One Link? | WhatsApp Wedding Invitations |
 | 3 | Fri 2026-12-11 | 9:30 PM | ia-013: Sangeet Invitation Video: Your Sangeet Film in a Deep Plum Card | Sangeet Night Invitations |
@@ -28,7 +28,7 @@ Daily habit, about 10 minutes: re-save one older pin to a second relevant board,
 | 6 | Mon 2026-12-14 | 7:30 PM | ia-056: Wedding Website India: Your Wedding on Your Own .com Domain | Wedding Website Inspiration |
 | 6 | Mon 2026-12-14 | 9:30 PM | ia-027: Sangeet Invitation Card with Date, Venue and One-Tap Directions | Sangeet Night Invitations |
 | 7 | Tue 2026-12-15 | 7:30 PM | ia-024: 3D Paper-Craft Wedding Card, Digital: Wax Seals and Pop-Up Scenes | 3D Paper-Craft Wedding Cards |
-| 7 | Tue 2026-12-15 | 9:30 PM | ia-043: Celebration Plan ₹11,999: Every Function, Live RSVP and a Save-the-Date Video | Wedding Guest RSVP & Itinerary Ideas |
+| 7 | Tue 2026-12-15 | 9:30 PM | ia-043: Celebration Plan ₹9,999: Every Function, Live RSVP and a Save-the-Date Video | Wedding Guest RSVP & Itinerary Ideas |
 
 ### Week 2 · last-minute December weddings and holiday family time: fast delivery, final checks, etiquette
 
@@ -56,7 +56,7 @@ Daily habit, about 10 minutes: re-save one older pin to a second relevant board,
 | 15 | Wed 2026-12-23 | 7:30 PM | ia-035: Save the Date to Family Album: The Indian Wedding Invite Journey in 6 Steps | Save the Date Ideas India |
 | 15 | Wed 2026-12-23 | 9:30 PM | ia-008: Polaroid Wedding Invitation Video: Pre-Wedding Photos as a Keepsake Reel | Indian Wedding Invitation Video Ideas |
 | 16 | Thu 2026-12-24 | 7:30 PM | ia-010: Save the Date Video Idea: Golden Hour Pre-Wedding Shoot, Full Screen | Save the Date Ideas India |
-| 16 | Thu 2026-12-24 | 9:30 PM | ia-044: Wedding Website with Your Own Domain: Shahi Website Plan, ₹34,999 | Wedding Website Inspiration |
+| 16 | Thu 2026-12-24 | 9:30 PM | ia-044: Wedding Website with Your Own Domain: Shahi Website Plan, ₹18,999 | Wedding Website Inspiration |
 | 17 | Fri 2026-12-25 | 7:30 PM | ia-041: NRI Wedding Website: Travel Info to Put Online for Guests Flying In | Wedding Website Inspiration |
 | 17 | Fri 2026-12-25 | 9:30 PM | ia-053: Mehendi Reveal Save the Date Video for Indian Weddings: Hands, henna and a date | Haldi & Mehendi Invites |
 | 18 | Sat 2026-12-26 | 11:30 AM | ia-054: The Ring Save the Date Video for Indian Weddings: Quiet, elegant, unmistakable | Save the Date Ideas India |

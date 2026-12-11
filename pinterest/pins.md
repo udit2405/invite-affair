@@ -39,15 +39,15 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/shaadi-invitation-design-09.jpg
 - **Keywords:** shaadi invitation, shaadi card, wedding invitation video, maroon wedding invitation, digital shaadi card
 
-## ia-004 · Wedding E-Invite Price in India: Invite ₹3,999, Celebration ₹11,999, Website ₹34,999
+## ia-004 · Wedding E-Invite Price in India: Invite ₹3,999, Celebration ₹9,999, Website ₹18,999
 
-<img src="../../groomfit-website/invite-affair/assets/pinterest/pins/digital-wedding-invitation-plans-price-india.jpg" width="260" alt="Price pin listing three plans: Invite 3,999 rupees, Celebration 11,999 rupees (most chosen) and Shahi Website 34,999 rupees.">
+<img src="../../groomfit-website/invite-affair/assets/pinterest/pins/digital-wedding-invitation-plans-price-india.jpg" width="260" alt="Price pin listing three plans: Invite 3,999 rupees, Celebration 9,999 rupees (most chosen) and Shahi Website 18,999 rupees.">
 
 - **Type:** Product / plan · layout `plans`
 - **Board:** Indian Wedding Planning Checklist
 - **Publish:** Day 2, Thu 2026-12-10, 7:30 PM IST (CSV: `2026-12-10T14:00:00` UTC)
-- **Description** (366 chars): Three ways to invite. Invite (₹3,999): an animated invite for the main function, delivered in 48 hours. Celebration (₹11,999): every function, live RSVP, itinerary and a save-the-date video. Shahi Website (₹34,999): a full wedding website with your own domain and 1 year of hosting. One payment per wedding, paid only once we offer you a slot. WhatsApp us your date.
-- **Alt text:** Price pin listing three plans: Invite 3,999 rupees, Celebration 11,999 rupees (most chosen) and Shahi Website 34,999 rupees.
+- **Description** (366 chars): Three ways to invite. Invite (₹3,999): an animated invite for the main function, delivered in 48 hours. Celebration (₹9,999): every function, live RSVP, itinerary and a save-the-date video. Shahi Website (₹18,999): a full wedding website with your own domain and 1 year of hosting. One payment per wedding, paid only once we offer you a slot. WhatsApp us your date.
+- **Alt text:** Price pin listing three plans: Invite 3,999 rupees, Celebration 9,999 rupees (most chosen) and Shahi Website 18,999 rupees.
 - **Link:** https://www.groomfit.in/invite-affair/?utm_source=pinterest&utm_medium=pin&utm_campaign=planning-checklist&utm_content=ia-004#pricing
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/digital-wedding-invitation-plans-price-india.jpg
 - **Keywords:** e-invite price India, wedding invitation video price, digital wedding invitation price, wedding website cost India, wedding invitation plans
@@ -137,7 +137,7 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Type:** Design showcase · layout `phoneHeadline`
 - **Board:** Haldi & Mehendi Invites
 - **Publish:** Day 5, Sun 2026-12-13, 8:30 PM IST (CSV: `2026-12-13T15:00:00` UTC)
-- **Description** (325 chars): Haldi, mehendi, sangeet and the wedding, each with its own card inside one invite link: a Hindi couplet, the date, time and venue, plus directions. With the Celebration plan (₹11,999) every function is included, in two languages. This is a frame from our demo invite for Vivaan & Kavya. Send us your wedding date on WhatsApp.
+- **Description** (325 chars): Haldi, mehendi, sangeet and the wedding, each with its own card inside one invite link: a Hindi couplet, the date, time and venue, plus directions. With the Celebration plan (₹9,999) every function is included, in two languages. This is a frame from our demo invite for Vivaan & Kavya. Send us your wedding date on WhatsApp.
 - **Alt text:** Phone showing a cream and marigold haldi function card with a Hindi couplet, from a demo wedding invitation.
 - **Link:** https://www.groomfit.in/invite-affair/?utm_source=pinterest&utm_medium=pin&utm_campaign=haldi-mehendi&utm_content=ia-025#offerings
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/haldi-function-card-e-invite.jpg
@@ -150,7 +150,7 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Type:** Save the date / website · layout `phoneHeadline`
 - **Board:** Wedding Website Inspiration
 - **Publish:** Day 6, Mon 2026-12-14, 7:30 PM IST (CSV: `2026-12-14T14:00:00` UTC)
-- **Description** (347 chars): A wedding website on your own .com: a short film and location photos up top, a live countdown, the couple, your story, every celebration, venues, a family album and RSVP. Domain and hosting are included for 1 year in the Shahi Website plan (₹34,999), renewable yearly. Explore the sample for demo couple Vivaan & Kavya, then WhatsApp us your date.
+- **Description** (347 chars): A wedding website on your own .com: a short film and location photos up top, a live countdown, the couple, your story, every celebration, venues, a family album and RSVP. Domain and hosting are included for 1 year in the Shahi Website plan (₹18,999), renewable yearly. Explore the sample for demo couple Vivaan & Kavya, then WhatsApp us your date.
 - **Alt text:** Phone showing the hero of a sample wedding website: Vivaan and Kavya, 6 February 2027, Udaipur, with a countdown and RSVP button (demo couple).
 - **Link:** https://www.groomfit.in/invite-affair/sample/?utm_source=pinterest&utm_medium=pin&utm_campaign=wedding-website&utm_content=ia-056
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/wedding-website-india-own-domain.jpg
@@ -182,17 +182,17 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/3d-paper-craft-wedding-card-digital.jpg
 - **Keywords:** 3D wedding card, paper-craft wedding invitation, pop-up wedding card, wax seal wedding invitation, digital wedding card
 
-## ia-043 · Celebration Plan ₹11,999: Every Function, Live RSVP and a Save-the-Date Video
+## ia-043 · Celebration Plan ₹9,999: Every Function, Live RSVP and a Save-the-Date Video
 
-<img src="../../groomfit-website/invite-affair/assets/pinterest/pins/celebration-plan-every-function-rsvp-11999.jpg" width="260" alt="Maroon checklist pin listing what the 11,999 rupee Celebration plan includes.">
+<img src="../../groomfit-website/invite-affair/assets/pinterest/pins/celebration-plan-every-function-rsvp-9999.jpg" width="260" alt="Maroon checklist pin listing what the 9,999 rupee Celebration plan includes.">
 
 - **Type:** Product / plan · layout `checklist`
 - **Board:** Wedding Guest RSVP & Itinerary Ideas
 - **Publish:** Day 7, Tue 2026-12-15, 9:30 PM IST (CSV: `2026-12-15T16:00:00` UTC)
-- **Description** (361 chars): Our most chosen plan, Celebration (₹11,999), is customised to your colours, motifs and traditions: WhatsApp link, MP4 and a save-the-date video, every function from haldi to reception, live RSVP and guest list, itinerary with maps and dress code, versions for both families, two languages and two rounds of changes. Delivered in 5–7 days. WhatsApp us your date.
-- **Alt text:** Maroon checklist pin listing what the 11,999 rupee Celebration plan includes.
+- **Description** (361 chars): Our most chosen plan, Celebration (₹9,999), is customised to your colours, motifs and traditions: WhatsApp link, MP4 and a save-the-date video, every function from haldi to reception, live RSVP and guest list, itinerary with maps and dress code, versions for both families, two languages and two rounds of changes. Delivered in 5–7 days. WhatsApp us your date.
+- **Alt text:** Maroon checklist pin listing what the 9,999 rupee Celebration plan includes.
 - **Link:** https://www.groomfit.in/invite-affair/?utm_source=pinterest&utm_medium=pin&utm_campaign=rsvp-itinerary&utm_content=ia-043#pricing
-- **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/celebration-plan-every-function-rsvp-11999.jpg
+- **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/celebration-plan-every-function-rsvp-9999.jpg
 - **Keywords:** wedding invitation with RSVP, all functions wedding invite, wedding RSVP India, save the date video, wedding itinerary for guests
 
 ## ia-046 · Wedding Invitation Video in 48 Hours, from ₹3,999
@@ -416,17 +416,17 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/save-the-date-video-indian-design-04.jpg
 - **Keywords:** save the date video Indian, pre-wedding save the date video, save the date ideas India, save the date reel, save the date for WhatsApp
 
-## ia-044 · Wedding Website with Your Own Domain: Shahi Website Plan, ₹34,999
+## ia-044 · Wedding Website with Your Own Domain: Shahi Website Plan, ₹18,999
 
-<img src="../../groomfit-website/invite-affair/assets/pinterest/pins/shahi-wedding-website-34999-own-domain.jpg" width="260" alt="Maroon checklist pin listing what the 34,999 rupee Shahi Website plan includes.">
+<img src="../../groomfit-website/invite-affair/assets/pinterest/pins/shahi-wedding-website-18999-own-domain.jpg" width="260" alt="Maroon checklist pin listing what the 18,999 rupee Shahi Website plan includes.">
 
 - **Type:** Product / plan · layout `checklist`
 - **Board:** Wedding Website Inspiration
 - **Publish:** Day 16, Thu 2026-12-24, 9:30 PM IST (CSV: `2026-12-24T16:00:00` UTC)
-- **Description** (361 chars): The Shahi Website (₹34,999) is a fully bespoke wedding website on your own domain, with hosting included for 1 year and renewable. It has everything in Celebration plus a guest dashboard, RSVP reminders sent for you, a live family album with PIN-protected private photos, unlimited languages and a dedicated designer. See the sample, then WhatsApp us your date.
-- **Alt text:** Maroon checklist pin listing what the 34,999 rupee Shahi Website plan includes.
+- **Description** (361 chars): The Shahi Website (₹18,999) is a fully bespoke wedding website on your own domain, with hosting included for 1 year and renewable. It has everything in Celebration plus a guest dashboard, RSVP reminders sent for you, a live family album with PIN-protected private photos, unlimited languages and a dedicated designer. See the sample, then WhatsApp us your date.
+- **Alt text:** Maroon checklist pin listing what the 18,999 rupee Shahi Website plan includes.
 - **Link:** https://www.groomfit.in/invite-affair/sample/?utm_source=pinterest&utm_medium=pin&utm_campaign=wedding-website&utm_content=ia-044
-- **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/shahi-wedding-website-34999-own-domain.jpg
+- **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/shahi-wedding-website-18999-own-domain.jpg
 - **Keywords:** wedding website India, wedding website with own domain, wedding website cost India, luxury wedding website, family wedding album online
 
 ## ia-041 · NRI Wedding Website: Travel Info to Put Online for Guests Flying In
@@ -488,7 +488,7 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Type:** Educational · layout `checklist`
 - **Board:** Wedding Website Inspiration
 - **Publish:** Day 19, Sun 2026-12-27, 11:30 AM IST (CSV: `2026-12-27T06:00:00` UTC)
-- **Description** (347 chars): Planning a wedding website? These are the sections guests actually use: the couple, your story, every celebration, venues and travel, a live family album, a PIN-locked gallery for close family, and RSVP. Our sample site for demo couple Vivaan & Kavya has all seven. The Shahi Website plan is ₹34,999 with domain and 1 year of hosting. WhatsApp us.
+- **Description** (347 chars): Planning a wedding website? These are the sections guests actually use: the couple, your story, every celebration, venues and travel, a live family album, a PIN-locked gallery for close family, and RSVP. Our sample site for demo couple Vivaan & Kavya has all seven. The Shahi Website plan is ₹18,999 with domain and 1 year of hosting. WhatsApp us.
 - **Alt text:** Ivory checklist pin listing seven wedding website sections, from the couple and story to album, private gallery and RSVP.
 - **Link:** https://www.groomfit.in/invite-affair/sample/?utm_source=pinterest&utm_medium=pin&utm_campaign=wedding-website&utm_content=ia-033
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/wedding-website-sections-checklist.jpg
@@ -540,7 +540,7 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Type:** Product / plan · layout `phoneHeadline`
 - **Board:** Indian Wedding Planning Checklist
 - **Publish:** Day 21, Tue 2026-12-29, 7:30 PM IST (CSV: `2026-12-29T14:00:00` UTC)
-- **Description** (329 chars): Getting wedding-ready with BrideFit or GroomFit? You get 15% off any Invite Affair plan, plus a free wedding wardrobe guide. Choose Invite (₹3,999), Celebration (₹11,999) or Shahi Website (₹34,999), each as one payment per wedding. Design shown is a sample with demo names (Ajeet & Mahika). Send us your wedding date on WhatsApp.
+- **Description** (329 chars): Getting wedding-ready with BrideFit or GroomFit? You get 15% off any Invite Affair plan, plus a free wedding wardrobe guide. Choose Invite (₹3,999), Celebration (₹9,999) or Shahi Website (₹18,999), each as one payment per wedding. Design shown is a sample with demo names (Ajeet & Mahika). Send us your wedding date on WhatsApp.
 - **Alt text:** Phone showing sample design 01 with demo names, under the headline 15% off any plan for BrideFit and GroomFit clients.
 - **Link:** https://www.groomfit.in/invite-affair/?utm_source=pinterest&utm_medium=pin&utm_campaign=planning-checklist&utm_content=ia-048#pricing
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/bridefit-groomfit-clients-15-off-wedding-invite.jpg
@@ -566,7 +566,7 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Type:** Educational · layout `checklist`
 - **Board:** Wedding Guest RSVP & Itinerary Ideas
 - **Publish:** Day 22, Wed 2026-12-30, 7:30 PM IST (CSV: `2026-12-30T14:00:00` UTC)
-- **Description** (342 chars): For a multi-day Indian wedding, guests need one clear timeline: every function in order, times and venues, a map for each, the dress code, travel and stay details and even the weather. Our digital itineraries put all of it in one link with maps and reminders, included in the Celebration plan (₹11,999). Send us your wedding date on WhatsApp.
+- **Description** (342 chars): For a multi-day Indian wedding, guests need one clear timeline: every function in order, times and venues, a map for each, the dress code, travel and stay details and even the weather. Our digital itineraries put all of it in one link with maps and reminders, included in the Celebration plan (₹9,999). Send us your wedding date on WhatsApp.
 - **Alt text:** Checklist pin listing what a wedding itinerary for guests should cover, from functions and venues to travel and weather.
 - **Link:** https://www.groomfit.in/invite-affair/?utm_source=pinterest&utm_medium=pin&utm_campaign=rsvp-itinerary&utm_content=ia-031#pricing
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/wedding-itinerary-for-guests-what-to-include.jpg
@@ -605,7 +605,7 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Type:** Product / plan · layout `phoneHeadline`
 - **Board:** WhatsApp Wedding Invitations
 - **Publish:** Day 23, Thu 2026-12-31, 9:30 PM IST (CSV: `2026-12-31T16:00:00` UTC)
-- **Description** (327 chars): Not sure whether you need a simple invite, every function with RSVP or a full wedding website? Send us your wedding date on WhatsApp and we will suggest a plan in 10 minutes. A real person replies. Plans are Invite ₹3,999, Celebration ₹11,999 and Shahi Website ₹34,999, each one payment per wedding. Message us on WhatsApp now.
+- **Description** (327 chars): Not sure whether you need a simple invite, every function with RSVP or a full wedding website? Send us your wedding date on WhatsApp and we will suggest a plan in 10 minutes. A real person replies. Plans are Invite ₹3,999, Celebration ₹9,999 and Shahi Website ₹18,999, each one payment per wedding. Message us on WhatsApp now.
 - **Alt text:** Phone showing a WhatsApp chat with a shared wedding invitation, under the headline Send your date, we will suggest a plan.
 - **Link:** https://www.groomfit.in/invite-affair/?utm_source=pinterest&utm_medium=pin&utm_campaign=whatsapp-invitations&utm_content=ia-050#pricing
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/not-sure-which-wedding-invite-plan-whatsapp.jpg
@@ -670,7 +670,7 @@ Every design and sample shown uses demo names: Vivaan & Kavya on the demo invite
 - **Type:** Educational · layout `beforeAfter`
 - **Board:** Wedding Guest RSVP & Itinerary Ideas
 - **Publish:** Day 26, Sun 2027-01-03, 11:30 AM IST (CSV: `2027-01-03T06:00:00` UTC)
-- **Description** (337 chars): Counting guests in a notebook means calling every family and guessing meal choices. With live RSVP, guests reply in a tap with attendance, number of guests and meal choice, and every answer lands in one list with the headcount for each function. Live RSVP comes with the Celebration plan (₹11,999). Send us your wedding date on WhatsApp.
+- **Description** (337 chars): Counting guests in a notebook means calling every family and guessing meal choices. With live RSVP, guests reply in a tap with attendance, number of guests and meal choice, and every answer lands in one list with the headcount for each function. Live RSVP comes with the Celebration plan (₹9,999). Send us your wedding date on WhatsApp.
 - **Alt text:** Comparison pin: a paper guest list versus a phone showing a live RSVP list with attending, pending and declined counts (demo guests).
 - **Link:** https://www.groomfit.in/invite-affair/?utm_source=pinterest&utm_medium=pin&utm_campaign=rsvp-itinerary&utm_content=ia-037#pricing
 - **Media URL:** https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/pins/wedding-guest-list-paper-vs-live-rsvp.jpg

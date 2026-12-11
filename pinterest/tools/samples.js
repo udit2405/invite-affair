@@ -17,8 +17,8 @@ module.exports = {
       eyebrow: 'Wedding e-invite price · India', headline: 'Three ways <em>to invite.</em>',
       plans: [
         { name: 'Invite', price: '₹3,999', line: 'Animated invite, main function, delivered in 48 hours' },
-        { name: 'Celebration', price: '₹11,999', line: 'All functions, live RSVP, itinerary, save-the-date video', pop: true },
-        { name: 'Shahi Website', price: '₹34,999', line: 'Full wedding website, own domain + 1 year hosting' }],
+        { name: 'Celebration', price: '₹9,999', line: 'All functions, live RSVP, itinerary, save-the-date video', pop: true },
+        { name: 'Shahi Website', price: '₹18,999', line: 'Full wedding website, own domain + 1 year hosting' }],
       note: 'One payment per wedding. Pay only once we offer you a slot.', cta: 'Send us your wedding date' } },
     { id: 'ia-005', layout: 'design', file: 'haldi-invitation-video-design-07.jpg', data: {
       eyebrow: 'Haldi invitation video', headline: 'The Haldi <em>Invite</em>',
