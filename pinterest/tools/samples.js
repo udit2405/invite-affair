@@ -12,13 +12,13 @@ module.exports = {
     { id: 'ia-003', layout: 'checklist', file: '7-things-your-wedding-invite-link-should-have.jpg', data: {
       eyebrow: 'Wedding e-invite checklist', headline: '7 things your invite link <em>should have</em>',
       items: ['Opens on any phone', 'No app, no login', 'WhatsApp link + MP4 video', 'Countdown to your big day', 'Venue maps and calendar reminders', 'Scratch-to-reveal moments', 'Live updates on the same link'],
-      cta: 'Plans from ₹3,999' } },
-    { id: 'ia-004', layout: 'plans', file: 'digital-wedding-invitation-plans-price-india.jpg', data: {
-      eyebrow: 'Wedding e-invite price · India', headline: 'Three ways <em>to invite.</em>',
+      cta: 'Send your date on WhatsApp' } },
+    { id: 'ia-004', layout: 'plans', file: 'digital-wedding-invitation-plans-india.jpg', data: {
+      eyebrow: 'Wedding e-invite plans · India', headline: 'Three ways <em>to invite.</em>',
       plans: [
-        { name: 'Invite', price: '₹3,999', line: 'Animated invite, main function, delivered in 48 hours' },
-        { name: 'Celebration', price: '₹9,999', line: 'All functions, live RSVP, itinerary, save-the-date video', pop: true },
-        { name: 'Shahi Website', price: '₹18,999', line: 'Full wedding website, own domain + 1 year hosting' }],
+        { name: 'Invite', price: '', line: 'Animated invite, main function, delivered in 48 hours' },
+        { name: 'Celebration', price: '', line: 'All functions, live RSVP, itinerary, save-the-date video', pop: true },
+        { name: 'Shahi Website', price: '', line: 'Full wedding website, own domain + 1 year hosting' }],
       note: 'One payment per wedding. Pay only once we offer you a slot.', cta: 'Send us your wedding date' } },
     { id: 'ia-005', layout: 'design', file: 'haldi-invitation-video-design-07.jpg', data: {
       eyebrow: 'Haldi invitation video', headline: 'The Haldi <em>Invite</em>',

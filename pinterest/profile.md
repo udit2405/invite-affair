@@ -5,11 +5,11 @@
 | Field | Value | Length |
 |---|---|---|
 | Display name | **The Invite Affair by GroomFit** | 29 / 30 |
-| Bio | **Wedding invitation videos, WhatsApp e-invites, RSVP & wedding websites for Indian weddings. Plans from ₹3,999. Send us your wedding date on WhatsApp.** | 149 / 160 |
+| Bio | **Wedding invitation videos, WhatsApp e-invites, RSVP & wedding websites for Indian weddings. Send us your wedding date on WhatsApp.** | 149 / 160 |
 | Website | `https://www.groomfit.in/invite-affair/?utm_source=pinterest&utm_medium=social&utm_campaign=profile` | |
 
 Alternative bio (148 chars, more event keywords):
-> Haldi, mehendi, sangeet & wedding invitation videos sent as one WhatsApp link. RSVP + wedding websites. Plans from ₹3,999. WhatsApp us your date.
+> Haldi, mehendi, sangeet & wedding invitation videos sent as one WhatsApp link. RSVP + wedding websites. WhatsApp us your date.
 
 Username suggestions, in order. Pinterest usernames take 3–30 letters, numbers and underscores. I can't check availability from here, so try them in this order:
 

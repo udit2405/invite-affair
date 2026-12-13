@@ -2,7 +2,7 @@
 const fs = require('fs');
 const RAW = 'https://raw.githubusercontent.com/udit2405/invite-affair/pinterest-launch/pinterest/media/videos/';
 const SITE = 'https://www.groomfit.in/invite-affair/';
-const tail = ' Every invite from The Invite Affair arrives as a WhatsApp link plus an MP4 video, personalised by our team. Sample with demo names. Plans from ₹3,999. Send us your wedding date on WhatsApp.';
+const tail = ' Every invite from The Invite Affair arrives as a WhatsApp link plus an MP4 video, personalised by our team. Sample with demo names. Send us your wedding date on WhatsApp.';
 const V = [
   ['haldi-invitation-video', 'Haldi & Mehendi Invites', 'Haldi Invitation Video for WhatsApp: Your Haldi in a Turmeric Card', 'The Haldi Invite: your haldi film in a turmeric card.', 'designs/', 'haldi-mehendi', '', '2026-12-09T10:00:00', 'haldi invitation video, haldi invite, WhatsApp haldi invitation'],
   ['sangeet-invitation-video', 'Sangeet Night Invitations', 'Sangeet Night Invitation Video in Deep Plum and Gold', 'The Sangeet Night: your sangeet film in a deep plum card.', 'designs/', 'sangeet', '', '2026-12-11T10:00:00', 'sangeet invitation video, sangeet night invite, sangeet card'],

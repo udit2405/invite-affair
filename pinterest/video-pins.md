@@ -26,7 +26,7 @@ Every frame is a sample design with its "SAMPLE" watermark and demo names.
 - **Source:** Design 07, The Haldi Invite, seconds 0–12. Demo couple Aarush & Priya.
 - **0–3.5 s:** the film opens in the turmeric card. Overlay: *Haldi invitation video / Your haldi, in a turmeric card / Sample · demo names*.
 - **3.5–12 s:** the haldi film plays inside the card, with invitation lines below.
-- **12–14.5 s:** end card: *Send us your wedding date · WhatsApp link + MP4 video. Plans from ₹3,999 · Message us on WhatsApp*.
+- **12–14.5 s:** end card: *Send us your wedding date · WhatsApp link + MP4 video · Message us on WhatsApp*.
 - **Board:** Haldi & Mehendi Invites.
 - **Title:** Haldi Invitation Video for WhatsApp: Your Haldi in a Turmeric Card
 - **Link:** `…/invite-affair/designs/?utm_source=pinterest&utm_medium=video&utm_campaign=haldi-mehendi&utm_content=iv-01`
@@ -78,4 +78,4 @@ Every frame is a sample design with its "SAMPLE" watermark and demo names.
 - **Improvement for later:** add the theme name as a caption on each cut.
 
 **Description template for every video pin** (fill in the bracket, then check it's 250–450 characters):
-> [Design / theme]: [one line from the site]. Every invite from The Invite Affair arrives as a WhatsApp link plus an MP4 video, personalised by our team. Sample with demo names. Plans from ₹3,999. Send us your wedding date on WhatsApp.
+> [Design / theme]: [one line from the site]. Every invite from The Invite Affair arrives as a WhatsApp link plus an MP4 video, personalised by our team. Sample with demo names. Send us your wedding date on WhatsApp.

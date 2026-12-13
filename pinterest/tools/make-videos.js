@@ -37,7 +37,7 @@ p{font:500 28px/1.4 Montserrat;opacity:.9}
 .cta{margin-top:54px;background:#D9B05A;color:#4A1421;font:600 22px Montserrat;letter-spacing:.14em;text-transform:uppercase;padding:22px 32px;border-radius:8px}
 .u{position:absolute;bottom:90px;left:0;right:0;text-align:center;font:500 20px Montserrat;letter-spacing:.14em;opacity:.8}
 </style></head><body><div class="f"></div><div class="c"><div class="b">THE INVITE AFFAIR · BY GROOMFIT</div>
-<h1>Send us your <em>wedding date</em></h1><p>WhatsApp link + MP4 video.<br>Plans from ₹3,999.</p><div class="cta">Message us on WhatsApp</div></div>
+<h1>Send us your <em>wedding date</em></h1><p>WhatsApp link + MP4 video.<br>Every plan, one link.</p><div class="cta">Message us on WhatsApp</div></div>
 <div class="u">theinviteaffair · groomfit.in</div></body></html>`;
 
 const ff = args => execFileSync('ffmpeg', ['-v', 'error', '-y', ...args], { stdio: 'inherit' });
